@@ -38,7 +38,7 @@ fda() {
 }
 ```
 
-Suggested by @harelba and @dimonomid:
+Suggested by [@harelba](https://github.com/harelba) and [@dimonomid](https://github.com/dimonomid):
 
 ```sh
 # cdf - cd into the directory of the selected file

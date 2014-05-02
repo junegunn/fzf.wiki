@@ -3,8 +3,8 @@ Useful examples
 
 Feel free to edit this page if you have a nice example of using fzf.
 
-Opening files and directories
------------------------------
+Opening files
+-------------
 
 ```sh
 # fe [FUZZY PATTERN] - Open the selected file with the default editor
@@ -16,6 +16,9 @@ fe() {
   [ -n "$file" ] && ${EDITOR:-vim} "$file"
 }
 ```
+
+Changing directory
+------------------
 
 ```sh
 # fd - cd to selected directory
@@ -32,6 +35,17 @@ fd() {
 fda() {
   local dir
   dir=$(find ${1:-.} -type d 2> /dev/null | fzf +m) && cd "$dir"
+}
+```
+
+Suggested by @harelba and @dimonomid:
+
+```sh
+# cdf - cd into the directory of the selected file
+cdf() {
+   local file
+   local dir
+   file=$(fzf +m -q "$1") && dir=$(dirname "$file") && cd "$dir"
 }
 ```
 

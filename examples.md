@@ -1,6 +1,8 @@
 Useful examples
 ===============
 
+Feel free to edit this page if you have a nice example of using fzf.
+
 Opening files and directories
 -----------------------------
 

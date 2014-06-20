@@ -122,3 +122,14 @@ fs() {
   tmux switch-client -t "$session"
 }
 ```
+
+open files
+----
+
+```sh
+fo() {
+  local file
+  file=$(fzf --query="$1" --select-1 --exit-0)
+  [ -n "$file" ] && open "$file"
+}
+```

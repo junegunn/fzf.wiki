@@ -193,3 +193,14 @@ function! BuffersLines()
   return res
 endfunction
 ```
+
+Simple mru search
+---
+
+```vimL
+command! FZFMru call fzf#run({
+            \'source': v:oldfiles,
+            \'sink' : 'e ',
+            \'options' : '-m',
+            \})
+```

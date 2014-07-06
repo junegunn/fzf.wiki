@@ -229,7 +229,7 @@ function! GetCompletions()
                     \  (l:Prefix[0] == 'sp')
                     \)
         return join(l:Prefix + fzf#run({
-                    \'options': '-m --select-1 --query='.l:cmdline_list[-1]
+                    \'options': '--select-1 --query='.l:cmdline_list[-1]
                     \}))
     else 
         return join(l:Prefix + fzf#run({

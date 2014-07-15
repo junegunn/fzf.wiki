@@ -243,7 +243,7 @@ function! CmdLineDirComplete(prefix, options, rawdir)
                     \'"' . escape(l:dirprefix, " ") . '" . escape(v:val, " ")'))
     else
         return join(a:prefix + map(fzf#run({
-                    \'options': a:options . '--query='. a:rawdir }),
+                    \'options': a:options . ' --query='. a:rawdir }),
                     \'escape(v:val, " ")')) 
         "dropped --select-1 to speed things up on a long query
 endfunction

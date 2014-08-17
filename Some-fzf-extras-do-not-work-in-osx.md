@@ -9,3 +9,8 @@ Then:
 ```
 
 Job Done.
+
+
+***
+
+(From @junegunn) @evansimmons-ck Could you be more specific? I don't have any issue without findutils.

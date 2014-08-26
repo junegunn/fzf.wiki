@@ -94,7 +94,7 @@ fhe() {
 }
 ```
 
-This have been tested in bash and works.
+This have been tested in bash.
 
 Processes
 ---------

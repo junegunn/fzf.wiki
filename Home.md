@@ -1,1 +1,7 @@
-Welcome to the fzf wiki!
+```
+     ____      ____
+    / __/___  / __/
+   / /_/_  / / /_
+  / __/ / /_/ __/
+ /_/   /___/_/    Fuzzy finder for your shell
+```

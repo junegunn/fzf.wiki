@@ -312,7 +312,7 @@ endfunction
 command! FZFTag call fzf#run({
 \   'source'     : TagCommand(),
 \   'sink'       : 'tag',
-\   })<CR>
+\   })
 ```
 
 Fuzzy cmdline completion

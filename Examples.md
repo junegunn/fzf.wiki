@@ -56,6 +56,13 @@ cdf() {
 }
 ```
 
+Searching file contents
+-----------------------
+
+```sh
+grep --line-buffered --color=never -r "" * | fzf
+```
+
 Command history
 ---------------
 

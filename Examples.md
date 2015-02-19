@@ -1,8 +1,3 @@
-Feel free to edit this page if you have a nice example of using fzf.
-
-Shell scripts
-=============
-
 Opening files
 -------------
 

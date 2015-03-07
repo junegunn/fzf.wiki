@@ -1,3 +1,5 @@
+You can replace `fzf` command on each example with [`fzf-tmux`](https://github.com/junegunn/fzf#fzf-tmux-script) to start fzf in a new tmux split pane.
+
 ### Opening files
 
 ```sh

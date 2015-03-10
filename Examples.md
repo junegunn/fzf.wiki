@@ -228,6 +228,6 @@ alias jj=zz
 
 ```sh
 # fsfzf - browse file system
-# https://github.com/D630/gist-bin-pub/tree/master/fsfzf
+# https://github.com/D630/fzf-fs
 % . fsfzf.sh <ARG>
 ```

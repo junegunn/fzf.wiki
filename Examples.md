@@ -246,3 +246,20 @@ alias jj=zz
 # https://github.com/D630/fzf-fs
 % . fsfzf.sh <ARG>
 ```
+
+### Locate
+
+`Alt-i` to paste item from `locate /` output (zsh only):
+
+```sh
+# ALT-I - Paste the selected entry from locate output into the command line
+fzf-locate-widget() {
+  local selected
+  if selected=$(locate / | fzf +s -q "$LBUFFER"); then
+    LBUFFER=$selected
+  fi  
+  zle redisplay
+}
+zle     -N    fzf-locate-widget
+bindkey '\ei' fzf-locate-widget
+```

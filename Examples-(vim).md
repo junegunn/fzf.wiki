@@ -66,18 +66,13 @@ command! FZFMru call fzf#run({
             \})
 ```
 
-### Jump to tags (@atn34)
+### Jump to tags
 
-```vimL
-function! TagCommand()
-  return substitute('awk _!/^!/ { print \$1 }_ ', '_', "'", 'g')
-              \ . join(tagfiles(), ' ')
-endfunction
-
-command! FZFTag call fzf#run({
-\   'source'     : TagCommand(),
-\   'sink'       : 'tag',
-\   })
+```vim
+command! FZFTag if !empty(tagfiles()) | call fzf#run({
+\   'source': "sed '/^\\!/d;s/\t.*//' " . join(tagfiles()) . ' | uniq',
+\   'sink':   'tag',
+\ }) | else | echo 'No tags' | endif
 ```
 
 ### Search lines in all open vim buffers

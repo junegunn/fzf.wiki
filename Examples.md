@@ -204,10 +204,10 @@ Inspired by [v](https://github.com/rupa/v). Opens files in ~/.viminfo
 # Openings files in ~/.viminfo
 v() {
   local files
-  files=$(while read line; do
+  files=$(grep '^>' ~/.viminfo | cut -c3- |
+          while read line; do
             [ -f "${line/\~/$HOME}" ] && echo $line
-          done < <(grep '^>' ~/.viminfo | cut -c3-) | fzf-tmux -d -m) &&
-    vim ${files//\~/$HOME}
+          done | fzf-tmux -d -m) && vim ${files//\~/$HOME}
 }
 ```
 

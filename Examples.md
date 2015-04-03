@@ -201,7 +201,7 @@ ftpane () {
 Inspired by [v](https://github.com/rupa/v). Opens files in ~/.viminfo
 
 ```sh
-# Openings files in ~/.viminfo
+# v - open files in ~/.viminfo
 v() {
   local files
   files=$(grep '^>' ~/.viminfo | cut -c3- |

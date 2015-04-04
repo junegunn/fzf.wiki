@@ -273,7 +273,7 @@ alias jj=zz
 ```sh
 # c - browse chrome history
 c() {
-  local cols sep hist
+  local cols sep
   cols=$(( COLUMNS / 3 ))
   sep='{{::}}'
 

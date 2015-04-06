@@ -270,6 +270,8 @@ alias jj=zz
 
 ### Google Chrome (OS X)
 
+#### Browsing history
+
 ```sh
 # c - browse chrome history
 c() {
@@ -288,6 +290,10 @@ c() {
   fzf --ansi --multi | sed 's#.*\(https*://\)#\1#' | xargs open
 }
 ```
+
+#### Bookmarks
+
+https://gist.github.com/junegunn/15859538658e449b886f (for OS X)
 
 ### Browsing
 

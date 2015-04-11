@@ -9,6 +9,8 @@ command! -nargs=1 Locate call fzf#run(
 
 ### Open files in splits
 
+*Deprecated. Use CTRL-X/V//T with `:FZF` command.*
+
 ```vim
 " Open files in horizontal split
 nnoremap <silent> <Leader>s :call fzf#run({

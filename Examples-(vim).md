@@ -41,6 +41,8 @@ launcher. Refer to the [this wiki page][macvim-iterm2] to see how to set up.
 
 [macvim-iterm2]: https://github.com/junegunn/fzf/wiki/On-MacVim-with-iTerm2
 
+---
+
 ### `locate` command integration
 
 ```vim

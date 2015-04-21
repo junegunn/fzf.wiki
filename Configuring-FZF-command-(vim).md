@@ -1,5 +1,3 @@
-## Configuring `:FZF` command
-
 If you set up Vim plugin for fzf, `:FZF` command will become available. The following variables are used to configure its behavior.
 
 - `g:fzf_action`

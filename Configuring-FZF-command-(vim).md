@@ -3,6 +3,7 @@ If you set up Vim plugin for fzf, `:FZF` command will become available. The foll
 - `g:fzf_action`
 - `g:fzf_height`
 - `g:fzf_launcher`
+    - `g:Fzf_launcher` for function reference
 
 ### Key bindings
 

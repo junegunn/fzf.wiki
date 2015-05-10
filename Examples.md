@@ -61,6 +61,9 @@ cdf() {
 
 ```sh
 grep --line-buffered --color=never -r "" * | fzf
+
+# with ag - respects .agignore and .gitignore
+ag --nobreak --nonumbers --noheading . | fzf
 ```
 
 ### Command history

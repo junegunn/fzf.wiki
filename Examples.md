@@ -86,7 +86,7 @@ Replacing `eval` with `print -z` will push the arguments onto the editing buffer
 
 #### With write to terminal capabilities
 
-This have been tested in bash.
+These have been tested in bash.
 
 ```sh
 # utility function used to write the command in the shell

@@ -82,7 +82,7 @@ command! FZFTag if !empty(tagfiles()) | call fzf#run({
 ```vimL
 function! s:line_handler(l)
   let keys = split(a:l, ':\t')
-  exec 'buf ' . keys[0]
+  exec 'buf' keys[0]
   exec keys[1]
   normal! ^zz
 endfunction

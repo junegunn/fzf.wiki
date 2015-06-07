@@ -54,3 +54,9 @@ export FZF_DEFAULT_OPTS='
 
 ![](https://cloud.githubusercontent.com/assets/700826/7895679/1ad280ba-06d6-11e5-80a8-1fef0857e8e3.png)
 
+### Molokai
+
+```sh
+--color fg:252,bg:233,hl:67,fg+:252,bg+:235,hl+:81
+--color info:144,prompt:161,spinner:135,pointer:135,marker:118
+```

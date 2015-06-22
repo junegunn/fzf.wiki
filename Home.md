@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/junegunn/i/master/fzf.png" height="170" alt="fzf">
 
-### Links
+### Articles
 
 - [fzf+vim+tmux](http://junegunn.kr/2014/04/fzf+vim+tmux)
 - [fzf rewritten in go](http://junegunn.kr/2015/02/fzf-in-go/)

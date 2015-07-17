@@ -64,7 +64,7 @@ Suggested by [@l4u](https://github.com/l4u):
 # fj - changing directory with fasd
 fj() {
   local dir
-  dir=$(fasd -dl | fzf +m) && cd "$dir"
+  dir=$(fasd -Rdl | fzf --no-sort +m) && cd "$dir"
 }
 ```
 

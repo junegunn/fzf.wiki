@@ -403,6 +403,13 @@ alias j=z
 alias jj=zz
 ```
 
+### Shell bookmarks
+
+Yet another useful application for `fzf`: shell bookmarks. It looks as follows:
+![cdg_demo](http://dmitryfrank.com/_media/articles/cdg_recorded.gif)
+
+See complete article for details: [Fuzzy bookmarks for your shell](http://dmitryfrank.com/articles/shell_shortcuts)
+
 ### Google Chrome (OS X)
 
 #### Browsing history

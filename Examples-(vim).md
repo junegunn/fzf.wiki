@@ -66,7 +66,7 @@ nnoremap <silent> <Leader><Enter> :call fzf#run({
 command! FZFMru call fzf#run({
 \  'source':  v:oldfiles,
 \  'sink':    'e',
-\  'options': '-m',
+\  'options': '-m -x +s',
 \  'down':    '40%'})
 ```
 

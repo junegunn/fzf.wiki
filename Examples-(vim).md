@@ -64,10 +64,10 @@ nnoremap <silent> <Leader><Enter> :call fzf#run({
 
 ```vim
 command! FZFMru call fzf#run({
-            \'source': v:oldfiles,
-            \'sink' : 'e ',
-            \'options' : '-m',
-            \})
+\  'source':  v:oldfiles,
+\  'sink':    'e',
+\  'options': '-m',
+\  'down':    '40%'})
 ```
 
 #### Filtered `v:oldfiles` and open buffers
@@ -76,7 +76,7 @@ command! FZFMru call fzf#run({
 command! FZFMru call fzf#run({
 \ 'source':  reverse(s:all_files()),
 \ 'sink':    'edit',
-\ 'options': '-m --no-sort -x',
+\ 'options': '-m -x +s',
 \ 'down':    '40%' })
 
 function! s:all_files()

@@ -135,7 +135,7 @@ function! s:btags()
   try
     call fzf#run({'source':  s:btags_source(),
                  \'down':    '40%',
-                 \'options': '+m -d "\t" --with-nth 1,4.. --tiebreak=begin',
+                 \'options': '+m -d "\t" --with-nth 1,4.. --nth 1',
                  \'sink':    function('s:btags_sink')})
   catch
     echohl WarningMsg

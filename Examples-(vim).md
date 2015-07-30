@@ -96,16 +96,9 @@ command! -bar FZFTags if !empty(tagfiles()) | call fzf#run({
 \ }) | else | echo 'Preparing tags' | call system('ctags -R') | FZFTag | endif
 ```
 
-Jump to tags only in current file:
+### Jumps to tags in the current buffer
 
-```vim
-command! FZFTagFile if !empty(tagfiles()) | call fzf#run({
-\   'source': "cat " . tagfiles()[0] . ' | grep "' . expand('%:@') . '"' . " | sed -e '/^\\!/d;s/\t.*//' ". ' |  uniq',
-\   'sink':   'tag',
-\   'options':  '+m',
-\   'left':     60,
-\ }) | else | echo 'No tags' | endif
-```
+https://github.com/junegunn/fzf/issues/243#issuecomment-123719357
 
 ### Search lines in all open vim buffers
 

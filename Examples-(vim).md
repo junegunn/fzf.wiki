@@ -119,7 +119,7 @@ function! s:tags()
   endif
 
   call fzf#run({
-  \ 'source':  'cat '.join(map(tagfiles(), 'fnamemodify(v:val, ":S")')),
+  \ 'source':  'grep -v ^! '.join(map(tagfiles(), 'fnamemodify(v:val, ":S")')),
   \ 'options': '+m -d "\t" --with-nth 1,4.. -n 1 --tiebreak=index',
   \ 'down':    '40%',
   \ 'sink':    function('s:tags_sink')})

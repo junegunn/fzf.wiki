@@ -115,7 +115,7 @@ function! s:tags()
     echohl WarningMsg
     echom 'Preparing tags'
     echohl None
-    call system('ctags -R --excmd=number')
+    call system('ctags -R')
   endif
 
   call fzf#run({

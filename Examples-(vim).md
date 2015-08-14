@@ -1,3 +1,7 @@
+### `fzf.vim` repository
+
+https://github.com/junegunn/fzf.vim
+
 ### `locate` command integration
 
 ```vim

@@ -4,6 +4,7 @@
 - https://github.com/D630/fzf-contrib
 - https://github.com/D630/fzf-fs
 - https://github.com/uvaes/fzf-marks
+- https://github.com/jacksonfylle/ftags
 
 ### Similar implementations
 
@@ -15,4 +16,3 @@
 ### Tools to use with fzf
 
 - https://github.com/edi9999/path-extractor
-

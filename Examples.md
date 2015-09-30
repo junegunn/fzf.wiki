@@ -57,7 +57,7 @@ cdf() {
 }
 ```
 
-```
+```sh
 # Another CTRL-T script to select a directory and paste it into line
 
 __fzf_select_dir ()

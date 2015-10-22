@@ -235,7 +235,7 @@ fbr() {
   local branches branch
   branches=$(git branch -vv) &&
   branch=$(echo "$branches" | fzf +m) &&
-  git checkout $(echo "$branch" | sed "s/.* //")
+  git checkout $(echo "$branch" | awk '{print $1}' | sed "s/.* //")
 }
 
 # fbr - checkout git branch (including remote branches)

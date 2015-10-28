@@ -78,3 +78,12 @@ export FZF_DEFAULT_OPTS='
 --color fg:-1,bg:-1,hl:230,fg+:3,bg+:233,hl+:229
 --color info:150,prompt:110,spinner:150,pointer:167,marker:174
 ```
+
+### Seoul256
+
+![](https://i.imgur.com/PztjAsE.png)
+
+```sh
+--color fg:-1,bg:-1,hl:186,fg+:109,bg+:234,hl+:185
+--color info:108,prompt:216,spinner:108,pointer:161,marker:168
+```

@@ -496,6 +496,11 @@ https://gist.github.com/junegunn/15859538658e449b886f (for OS X)
 % [.] fzf-fs [<ARG>]
 ```
 
+```sh
+# Simple replacement for urlview in X
+# https://github.com/D630/bin/blob/master/furlview.sh
+% furlview.sh ( - | FILE ... )
+```
 ### Locate
 
 `Alt-i` to paste item from `locate /` output (zsh only):

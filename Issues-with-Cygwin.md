@@ -1,4 +1,6 @@
-See https://github.com/junegunn/fzf/issues/89
+If you install fzf using Cygwin's setup-*.exe package manager, you shouldn't have any of the below problems, but you may not be getting the latest code.
+
+See also https://github.com/junegunn/fzf/issues/89
 
 ### Source code in dos format
 

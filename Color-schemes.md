@@ -81,9 +81,9 @@ export FZF_DEFAULT_OPTS='
 
 ### Seoul256 Night
 
-![](https://i.imgur.com/p0HQxAz.png)
+![](https://i.imgur.com/jb2GQM7.png)
 
 ```sh
---color fg:109,bg:233,hl:187,fg+:110,bg+:234,hl+:181
---color info:108,prompt:179,spinner:108,pointer:131,marker:168
+--color fg:242,bg:233,hl:65,fg+:15,bg+:234,hl+:108
+--color info:108,prompt:109,spinner:108,pointer:168,marker:168
 ```

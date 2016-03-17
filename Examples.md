@@ -643,3 +643,10 @@ vs(){
 % . fzf-wrapper
 % [<ENV>...] __fzf_wrapper [<ARG>...]
 ```
+
+### LastPass CLI
+Search through your LastPass vault with [LastPass CLI](https://github.com/lastpass/lastpass-cli) and copy password to clipboard.
+
+```sh
+$ lpass show -c --password $(lpass ls  | fzf | awk '{print $(NF)}' | sed 's/\]//g')
+```

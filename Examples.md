@@ -143,6 +143,8 @@ builtin bind -x '"\C-x1": __fzf_select_dir'
 builtin bind '"\C-t": "\C-x1\e^\er"'
 ```
 
+Fuzzy cd for fish shell: https://gist.github.com/rumpelsepp/b1b416f52d6790de1aee
+
 ### Searching file contents
 
 ```sh

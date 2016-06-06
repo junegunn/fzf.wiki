@@ -1,7 +1,7 @@
 ### Projects based on fzf
 
 - https://github.com/atweiden/fzf-extras
-- https://github.com/D630/fzf-contrib
+- https://github.com/D630/fzf-contrib [discontinued]
 - https://github.com/D630/fzf-fs
 - https://github.com/uvaes/fzf-marks
 - https://github.com/jacksonfylle/ftags

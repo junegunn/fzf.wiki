@@ -5,6 +5,8 @@
 - https://github.com/D630/fzf-fs
 - https://github.com/uvaes/fzf-marks
 - https://github.com/jacksonfylle/ftags
+- https://github.com/lvht/fzf-mru [based on viminfo/shada]
+- https://github.com/tweekmonster/fzf-filemru
 
 ### Similar implementations
 

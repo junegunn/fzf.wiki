@@ -1,12 +1,20 @@
-### Projects based on fzf
+### Shell
 
 - https://github.com/atweiden/fzf-extras
 - https://github.com/D630/fzf-contrib [discontinued]
 - https://github.com/D630/fzf-fs
 - https://github.com/uvaes/fzf-marks
 - https://github.com/jacksonfylle/ftags
+
+### Vim
+
+- https://github.com/junegunn/fzf.vim
 - https://github.com/lvht/fzf-mru [based on viminfo/shada]
 - https://github.com/tweekmonster/fzf-filemru
+
+### Emacs
+
+- https://github.com/bling/fzf.el
 
 ### Similar implementations
 

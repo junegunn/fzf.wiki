@@ -83,7 +83,7 @@ export FZF_DEFAULT_OPTS='
 ![](https://i.imgur.com/hui2RmM.png)
 
 ```sh
---color fg:102,bg:233,hl:65,fg+:15,bg+:234,hl+:108
+--color fg:242,bg:233,hl:65,fg+:15,bg+:234,hl+:108
 --color info:108,prompt:109,spinner:108,pointer:168,marker:168
 ```
 

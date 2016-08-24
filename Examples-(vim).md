@@ -113,8 +113,8 @@ command! -bang Buffers call fzf#run(fzf#wrap('buffers',
 ### `locate` command integration
 
 ```vim
-command! -nargs=1 Locate call fzf#run(
-      \ {'source': 'locate <q-args>', 'sink': 'e', 'options': '-m'})
+command! -nargs=1 Locate call fzf#run(fzf#wrap(
+      \ {'source': 'locate <q-args>', 'options': '-m'}))
 ```
 
 `:Locate /` will list every file on the system. So make sure that you're using Go version of fzf which is significantly faster than the old Ruby version.

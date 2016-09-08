@@ -154,7 +154,7 @@ Fuzzy cd for fish shell: https://gist.github.com/rumpelsepp/b1b416f52d6790de1aee
 grep --line-buffered --color=never -r "" * | fzf
 
 # with ag - respects .agignore and .gitignore
-ag --nobreak --nonumbers --noheading . | fzf
+ag --nobreak --no-numbers --noheading . | fzf
 ```
 
 ### Command history

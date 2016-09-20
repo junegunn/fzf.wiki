@@ -22,6 +22,7 @@
 - https://github.com/lestrrat/peco
 - https://github.com/garybernhardt/selecta
 - https://github.com/thoughtbot/pick
+- https://github.com/sgtpep/pmenu
 
 ### Tools to use with fzf
 

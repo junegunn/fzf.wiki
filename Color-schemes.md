@@ -14,7 +14,6 @@ The color specification can be quite long if fully customized, so it's advised t
 
 ```sh
 export FZF_DEFAULT_OPTS='
-  --bind ctrl-f:page-down,ctrl-b:page-up
   --color fg:124,bg:16,hl:202,fg+:214,bg+:52,hl+:231
   --color info:52,prompt:196,spinner:208,pointer:196,marker:208
 '

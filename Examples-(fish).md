@@ -7,6 +7,10 @@ Examples for fish shell
 function fco -d "Fuzzy-find and checkout a branch"
   git branch --all | grep -v HEAD | string trim | fzf | xargs git checkout
 end
+
+function fcoc -d "Fuzzy-find and checkout a commit"
+  git log --pretty=oneline --abbrev-commit --reverse | fzf +s | xargs git checkout
+end
 ```
 
 ### SSH

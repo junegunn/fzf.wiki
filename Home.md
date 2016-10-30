@@ -6,6 +6,7 @@
 
 - [Examples](https://github.com/junegunn/fzf/wiki/Examples)
     - Various examples for bash and zsh
+    - [Examples for fish](https://github.com/junegunn/fzf/wiki/Examples-(fish))
 - [Examples (completion)](https://github.com/junegunn/fzf/wiki/Examples-(completion))
     - Learn how to write your own fuzzy completion
 - [Examples (vim)](https://github.com/junegunn/fzf/wiki/Examples-(vim))

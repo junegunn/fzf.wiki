@@ -15,7 +15,7 @@ gem install curses
 ```
 
 ## DevKit (Windows)
-1. Download [ncurses Windows port](http://invisible-island.net/datafiles/release/mingw64.zip). [[x86]](http://invisible-island.net/datafiles/release/mingw32.zip)
+1. Download [ncurses Windows port](http://invisible-island.net/datafiles/release/mingw64.zip). [x86](http://invisible-island.net/datafiles/release/mingw32.zip)
 2. Unzip to anywhere, for example `C:\ncurses`.
 3. Run `gem install curses --platform=ruby -- --with-ncurses-dir="C:\ncurses"` (Replace `C:\ncurses` with wherever you extracted it).
 4. Now when we `require 'curses'` we get `The specified module could not be found`. Opening up `curses.so` in a disassembler we see `libncursesw6.dll` is loaded.

@@ -6,6 +6,6 @@ flawlessly.
 [bin]: https://github.com/junegunn/fzf-bin/releases
 [wsl]: https://blogs.msdn.microsoft.com/wsl/
 
-### PowerShell
+### PowerShell support
 
 https://github.com/kelleyma49/PSFzf

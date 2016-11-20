@@ -1,5 +1,3 @@
-## Windows
-
 Pre-built binaries for Windows can be downloaded [here][bin]. However, other
 components of the project does not work on Windows. You might want to consider
 installing fzf on [Windows Subsystem for Linux][wsl] where everything runs

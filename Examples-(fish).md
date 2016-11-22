@@ -20,6 +20,13 @@ function fssh -d "Fuzzy-find ssh host and ssh into it"
 end
 ```
 
+### Tmux
+```
+function fs -d "Switch tmux session"
+  tmux list-sessions -F "#{session_name}" | fzf | xargs tmux switch-client -t
+end
+```
+
 ### LastPass CLI
 ```
 function fpass -d "Fuzzy-find a Lastpass entry and copy the password"

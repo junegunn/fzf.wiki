@@ -40,6 +40,8 @@ export FZF_DEFAULT_OPTS='
 - `pointer` Pointer to the current line
 - `marker`  Multi-select marker
 - `spinner` Streaming input indicator
+- `header`  Header
+
 
 ## Color schemes
 

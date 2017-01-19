@@ -1,3 +1,7 @@
+## Changing the layout
+
+See https://github.com/junegunn/fzf/wiki/Configuring-shell-key-bindings#changing-the-layout
+
 ## zsh
 
 ### Dedicated completion key

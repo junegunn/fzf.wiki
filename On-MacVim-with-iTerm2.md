@@ -93,7 +93,10 @@ osascript -e \
     end tell
     tell application "iTerm2"
         set myterm to (create window with default profile)
-        tell current session of first window
+        tell myterm
+          select
+        end
+        tell current session of myterm
             write text "cd " & quoted form of (item 2 of argv)
             write text (item 1 of argv) & " && exit"
         end tell
@@ -106,3 +109,5 @@ osascript -e \
     end tell
 end run' "$1" "$PWD"
 ```
+
+The `tell myterm select` may be helpful when the new window opens on a monitor which does not have the main iTerm2 window. My system, running macOS Sierra, does not automatically focus the newly opened window.

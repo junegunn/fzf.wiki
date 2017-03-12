@@ -167,3 +167,9 @@ _gen_fzf_default_opts() {
 }
 _gen_fzf_default_opts
 ```
+
+### Base16 colors for fzf
+
+A collection of colorschemes based on the [base16](https://github.com/chriskempson/base16) project.
+
+<https://github.com/nicodebo/base16-fzf>

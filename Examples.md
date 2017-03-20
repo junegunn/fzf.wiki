@@ -17,6 +17,7 @@ Table of Contents
    * [With <a href="https://github.com/clvv/fasd">fasd</a>.](#with-fasd)
 * [z](#z)
    * [Integration with <a href="https://github.com/rupa/z">z</a>.](#integration-with-z)
+   * [With <a href="https://github.com/changyuheng/fz">fz</a>.](#with-fz)
    * [With <a href="https://github.com/clvv/fasd">fasd</a>.](#with-fasd-1)
 * [Shell bookmarks](#shell-bookmarks)
 * [Google Chrome (OS X)](#google-chrome-os-x)

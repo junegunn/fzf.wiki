@@ -15,6 +15,8 @@ Table of Contents
 * [v](#v)
    * [Inspired by <a href="https://github.com/rupa/v">v</a>. Opens files in ~/.viminfo](#inspired-by-v-opens-files
    * [With <a href="https://github.com/clvv/fasd">fasd</a>.](#with-fasd)
+* [cd](#cd)
+   * [Integration with <a href="https://github.com/changyuheng/zsh-interactive-cd">cd</a>.](#integration-with-cd)
 * [z](#z)
    * [Integration with <a href="https://github.com/rupa/z">z</a>.](#integration-with-z)
    * [With <a href="https://github.com/changyuheng/fz">fz</a>.](#with-fz)
@@ -492,6 +494,14 @@ v() {
   file="$(fasd -Rfl "$1" | fzf -1 -0 --no-sort +m)" && vi "${file}" || return 1
 }
 ```
+
+### cd
+
+#### Integration with [cd](https://github.com/changyuheng/zsh-interactive-cd).
+
+Fish like interactive tab completion for cd in zsh.
+
+![zsh-interactive-cd-demo](https://raw.githubusercontent.com/changyuheng/zsh-interactive-cd/master/demo.gif)
 
 ### z
 

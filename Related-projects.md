@@ -12,6 +12,7 @@
 - https://github.com/junegunn/fzf.vim
 - https://github.com/lvht/fzf-mru [based on viminfo/shada]
 - https://github.com/tweekmonster/fzf-filemru
+- https://github.com/chew-z/itunes.vim [searching and playing iTunes Library]
 
 ### Emacs
 

@@ -720,7 +720,7 @@ The terminal command Tweak https://github.com/pindexis/marker.git
 
 [![asciicast](https://asciinema.org/a/122370.png)](https://asciinema.org/a/122370?autoplay=1)
 
-```
+```sh
 # marker templete select
 _fzf_marker_display() {
   local selected

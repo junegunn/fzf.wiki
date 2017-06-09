@@ -13,7 +13,7 @@ Table of Contents
 * [Tags](#tags)
 * [tmux](#tmux)
 * [v](#v)
-   * [Inspired by <a href="https://github.com/rupa/v">v</a>. Opens files in ~/.viminfo](#inspired-by-v-opens-files)
+   * [Inspired by v. Opens files in ~/.viminfo](#inspired-by-v-opens-files)
    * [With <a href="https://github.com/clvv/fasd">fasd</a>.](#with-fasd)
 * [cd](#cd)
    * [Integration with <a href="https://github.com/changyuheng/zsh-interactive-cd">zsh-interactive-cd</a>.](#integration-with-zsh-interactive-cd)

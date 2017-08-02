@@ -1,3 +1,5 @@
+To open fzf from MacVim in a new iTerm2 window, create an executable script with the following content and add let g:fzf_launcher = "PATH_TO_THE_SCRIPT_FILE %s" to your Vim configuration.
+
 # For iTerm2 version 3.0 and higher
 
 (Added by @amacdougall)

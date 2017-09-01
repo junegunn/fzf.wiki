@@ -48,7 +48,7 @@ export FZF_CTRL_R_OPTS='--sort --exact'
 Commands that are too long are not fully visible on screen. We can use `--preview` option to display the full command on the preview window. In the following example, we bind `?` key for toggling the preview window.
 
 ```sh
-export FZF_CTRL_R_OPTS="--preview 'echo {}' --preview-window down:3:hidden --bind '?:toggle-preview'"
+export FZF_CTRL_R_OPTS="--preview 'echo {}' --preview-window down:3:hidden:wrap --bind '?:toggle-preview'"
 ```
 
 ### Directly executing the command (CTRL-X CTRL-R)

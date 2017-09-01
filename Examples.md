@@ -526,7 +526,7 @@ To search for windows and show which is currently active, add [ftwind](https://g
 
 ### ASDF
 
-```
+```sh
 # Install one or more versions of specified language
 # e.g. `vmi rust` # => fzf multimode, tab to mark, enter to install
 # Mnemonic [V]ersion [M]anager [I]nstall

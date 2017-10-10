@@ -1,5 +1,7 @@
 *Disclaimer: The examples are maintained by the community and are not thoroughly tested*
 
+*Make sure that your script runs both on bash and zsh before adding it here*
+
 Table of Contents
 =================
 

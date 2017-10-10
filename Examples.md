@@ -663,12 +663,11 @@ Fish like interactive tab completion for cd in zsh.
 like normal z when used with arguments but displays an fzf prompt when used without.
 
 ```sh
-unalias ${_Z_CMD:-z} 2>/dev/null
-function ${_Z_CMD:-z} {
-  [[ $# -gt 0 ]] && _z $* && return
-  cd "$(_z -l 2>&1 | sed 's/^[^ ]* *//' | fzf --height 40% --reverse --inline-info +s --tac --query "${*##-* }")"
+unalias z 2> /dev/null
+z() {
+  [ $# -gt 0 ] && _z "$*" && return
+  cd "$(_z -l 2>&1 | fzf --height 40% --reverse --inline-info +s --tac --query "$*" | sed 's/^[0-9,.]* *//')"
 }
-
 ```
 
 Here is another version that also supports relaunching z with the arguments

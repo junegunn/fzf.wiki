@@ -28,10 +28,11 @@ Table of Contents
 * [Shell bookmarks](#shell-bookmarks)
 * [Google Chrome (OS X/linux)](#google-chrome-os-xlinux)
    * [Browsing history](#browsing-history)
-   * [Bookmarks](#bookmarks)
+   * [Bookmarks](#bookarks)
 * [Browsing](#browsing)
 * [Locate](#locate)
 * [mpd](#mpd)
+   * [fzf-mpd](#fzf-mpd)
 * [Readline](#readline)
 * [RVM](#rvm)
 * [Vagrant](#vagrant)
@@ -807,6 +808,14 @@ fmpc() {
   [ -n "$song_position" ] && mpc -q play $song_position
 }
 ```
+
+### fzf-mpd
+
+[fzf-mpd](https://github.com/piotryordanov/fzf-mpd) is a zsh plugin that allows you to control mpd using fzf. By typing `fm` in the command line, you will be able to easily browse genres, artists, albums and all songs.
+
+![](https://github.com/piotryordanov/fzf-mpd/raw/master/demo.gif)
+
+
 
 ### Readline
 

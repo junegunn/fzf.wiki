@@ -15,6 +15,7 @@ Windows binary does not support `--height` option which is used to start fzf in 
 `TERM` must be unset to run on the terminal. fzf unsets `TERM` when running on a bash with `TERM=cygwin`.
 
 - https://github.com/junegunn/fzf/issues/963
+- https://github.com/junegunn/fzf/issues/1093
 
 ### fzf uses `cmd.exe` to start `FZF_DEFAULT_COMMAND`
 

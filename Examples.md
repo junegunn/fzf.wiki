@@ -28,7 +28,7 @@ Table of Contents
 * [Shell bookmarks](#shell-bookmarks)
 * [Google Chrome (OS X/linux)](#google-chrome-os-xlinux)
    * [Browsing history](#browsing-history)
-   * [Bookmarks](#bookarks)
+   * [Bookmarks](#bookmarks)
 * [Browsing](#browsing)
 * [Locate](#locate)
 * [mpd](#mpd)

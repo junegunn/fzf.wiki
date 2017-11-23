@@ -6,6 +6,7 @@
 - https://github.com/uvaes/fzf-marks
 - https://github.com/jacksonfylle/ftags
 - https://github.com/DanielFGray/fzf-scripts
+- https://github.com/wfxr/forgit
 
 ### Vim
 

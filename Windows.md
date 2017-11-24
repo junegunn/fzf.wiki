@@ -46,10 +46,8 @@ To use relative filepaths, set `FZF_DEFAULT_COMMAND` to any of the following and
   ```
 
 ### PowerShell support
-
 https://github.com/kelleyma49/PSFzf
 
 
-### Windows Prompt and MSYS2
-
+### Windows Prompt(cmd) and MSYS2
 https://github.com/jesse23/with

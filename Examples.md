@@ -215,6 +215,8 @@ builtin bind '"\C-t": "\C-x1\e^\er"'
 
 Fuzzy cd for fish shell: https://gist.github.com/rumpelsepp/b1b416f52d6790de1aee
 
+autojump(macOS) + fzf for fish shell: https://gist.github.com/l4u/06502cf680b9a3817efddfb0a9a6ede8
+
 ### Searching file contents
 
 ```sh

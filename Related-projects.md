@@ -7,6 +7,7 @@
 - https://github.com/jacksonfylle/ftags
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/wfxr/forgit
+- https://github.com/EfforiaKnight/fizzygit
 
 ### Vim
 

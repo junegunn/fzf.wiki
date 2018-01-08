@@ -31,6 +31,7 @@
 ### Tools to use with fzf
 
 - https://github.com/edi9999/path-extractor
+- https://github.com/genotrance/ff
 
 ### Articles
 

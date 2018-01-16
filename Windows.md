@@ -30,7 +30,7 @@ To use relative filepaths, set `FZF_DEFAULT_COMMAND` to any of the following and
 
 - cmd.exe https://github.com/junegunn/fzf/pull/971#issuecomment-313971408
   ```dosbatch
-  cmd.exe /v:on/s/c "for /r %P in (*) do @(set _relpath=%P & echo !_relpath:%cd%\=!)"
+  cmd.exe /v:on/s/c "for /r %P in (*) do @(set _relpath=%P & echo !_relpath:%__cd__%=!)"
   ```
 - powershell https://github.com/junegunn/fzf/issues/960
   ```dosbatch

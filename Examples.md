@@ -33,6 +33,7 @@ Table of Contents
 * [Locate](#locate)
 * [mpd](#mpd)
    * [fzf-mpd](#fzf-mpd)
+   * [clerk](#clerk)
 * [Readline](#readline)
 * [RVM](#rvm)
 * [Vagrant](#vagrant)
@@ -909,7 +910,11 @@ fmpc() {
 
 ![](https://github.com/piotryordanov/fzf-mpd/raw/master/demo.gif)
 
+### clerk
 
+[clerk](https://github.com/carnager/clerk) is an MPD client using rofi or fzf.
+
+![](https://camo.githubusercontent.com/58bc51b41274d612f8e6fd4bc9609a5864102e3a/68747470733a2f2f7069632e35333238302e64652f636c65726b2e706e67)
 
 ### Readline
 

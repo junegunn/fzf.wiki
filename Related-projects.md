@@ -27,6 +27,7 @@
 - https://github.com/garybernhardt/selecta
 - https://github.com/thoughtbot/pick
 - https://github.com/sgtpep/pmenu
+- https://github.com/lotabout/skim
 
 ### Tools to use with fzf
 

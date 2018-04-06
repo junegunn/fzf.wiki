@@ -20,6 +20,9 @@
 
 - https://github.com/bling/fzf.el
 
+### Tmux
+- https://github.com/wfxr/tmux-fzf-url
+
 ### Similar implementations
 
 - https://github.com/mooz/percol

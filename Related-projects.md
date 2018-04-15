@@ -8,6 +8,7 @@
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/wfxr/forgit
 - https://github.com/EfforiaKnight/fizzygit
+- https://github.com/wfxr/formarks
 
 ### Vim
 

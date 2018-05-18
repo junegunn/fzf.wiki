@@ -35,6 +35,7 @@ Table of Contents
 * [mpd](#mpd)
    * [fzf-mpd](#fzf-mpd)
    * [clerk](#clerk)
+   * [fmui](#fmui)
 * [Readline](#readline)
 * [RVM](#rvm)
 * [Vagrant](#vagrant)
@@ -922,6 +923,15 @@ fmpc() {
 [fzf-mpd](https://github.com/piotryordanov/fzf-mpd) is a zsh plugin that allows you to control mpd using fzf. By typing `fm` in the command line, you will be able to easily browse genres, artists, albums and all songs.
 
 ![](https://github.com/piotryordanov/fzf-mpd/raw/master/demo.gif)
+
+
+### fmui
+
+[fmui](https://github.com/seebye/fmui) is an user interface for mpd using mpc and fzf.
+
+![](https://github.com/seebye/fmui/raw/master/media/1.png)
+![](https://github.com/seebye/fmui/raw/master/media/2.png)
+![](https://github.com/seebye/fmui/raw/master/media/3.png)
 
 ### clerk
 

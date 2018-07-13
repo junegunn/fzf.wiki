@@ -790,6 +790,8 @@ Fish like interactive tab completion for cd in zsh.
 ### autojump
 
 ### Integration with [autojump](https://github.com/wting/autojump)
+
+like normal autojump when used with arguments but displays an fzf prompt when used without
 ```sh
 j() {
     if [[ "$#" -ne 0 ]]; then

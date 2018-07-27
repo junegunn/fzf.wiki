@@ -16,6 +16,7 @@ Windows binary does not support `--height` option which is used to start fzf in 
 
 - https://github.com/junegunn/fzf/issues/963
 - https://github.com/junegunn/fzf/issues/1093
+- https://github.com/junegunn/fzf.vim/issues/677
 
 ### fzf uses `cmd.exe` to start `FZF_DEFAULT_COMMAND`
 

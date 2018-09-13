@@ -799,6 +799,11 @@ v() {
 
 #### Integration with [zsh-interactive-cd](https://github.com/changyuheng/zsh-interactive-cd).
 
+Fish like interactive tab completion for cd in zsh.
+
+![zsh-interactive-cd-demo](https://raw.githubusercontent.com/changyuheng/zsh-interactive-cd/master/demo.gif)
+
+#### Interactive cd
 Like normal cd but opens an interactive navigation window when called with no arguments.  For ls, use -FG instead of --color=always on osx.
 ```sh
 function cd() {
@@ -820,10 +825,6 @@ function cd() {
     done
 }
 ```
-
-Fish like interactive tab completion for cd in zsh.
-
-![zsh-interactive-cd-demo](https://raw.githubusercontent.com/changyuheng/zsh-interactive-cd/master/demo.gif)
 
 ### autojump
 

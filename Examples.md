@@ -817,7 +817,8 @@ function cd() {
             fzf --height 40% --reverse --preview '
                 echo -n "$(pwd)/" | sed "s;//;/;";
                 echo {}; echo; nxt="$(echo {})";
-                [[ "$nxt" == "" ]] && echo "Close Navigator" ||
+                [[ "$nxt" == "" ]] &&
+                        echo "Close Navigator\n" && ls -p --color=always ||
                     ls -p --color=always {}
         ')"
         [[ ${#dir} != 0 ]] || return 0

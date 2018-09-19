@@ -110,3 +110,16 @@ _fzf_complete_git_post() {
     awk '{print $1}'
 }
 ```
+
+### Custom trigger-less completion
+If you want to remove the `**` trigger just for certain completions, you can achieve this like so:
+
+```
+_fzf_complete_ssh_notrigger() {
+    FZF_COMPLETION_TRIGGER='' _fzf_complete_ssh
+}
+
+complete -o bashdefault -o default -F _fzf_complete_ssh_notrigger ssh
+complete -o bashdefault -o default -F _fzf_complete_ssh_notrigger mosh
+complete -o bashdefault -o default -F _fzf_complete_ssh_notrigger ss
+```

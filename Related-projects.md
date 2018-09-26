@@ -21,6 +21,10 @@
 
 - https://github.com/bling/fzf.el
 
+### Kakoune
+
+- https://github.com/andreyorst/fzf.kak
+
 ### Tmux
 - https://github.com/wfxr/tmux-fzf-url
 

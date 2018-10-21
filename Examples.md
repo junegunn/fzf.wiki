@@ -33,9 +33,9 @@ Table of Contents
 * [Browsing](#browsing)
 * [Locate](#locate)
 * [mpd](#mpd)
+   * [fmui](#fmui)
    * [fzf-mpd](#fzf-mpd)
    * [clerk](#clerk)
-   * [fmui](#fmui)
 * [Readline](#readline)
 * [RVM](#rvm)
 * [Vagrant](#vagrant)
@@ -1017,6 +1017,7 @@ fmpc() {
 
 [fmui](https://github.com/seebye/fmui) is an user interface for mpd using mpc and fzf.
 
+![](https://github.com/seebye/fmui/raw/master/media/4.png)
 ![](https://github.com/seebye/fmui/raw/master/media/1.png)
 ![](https://github.com/seebye/fmui/raw/master/media/2.png)
 ![](https://github.com/seebye/fmui/raw/master/media/3.png)

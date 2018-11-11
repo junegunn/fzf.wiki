@@ -487,6 +487,7 @@ fshow_preview() {
                 --bind "alt-y:execute:$_gitLogLineToHash | xclip"
 }
 ```
+Compare `develop` and `master` branch with [`git-stack`](https://github.com/hankchanocd/git-stack) 
 
 ```sh
 # fcs - get git commit sha

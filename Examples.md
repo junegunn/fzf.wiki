@@ -379,6 +379,8 @@ fkill() {
 
 ### Git
 
+List all available git commands and help with [`git-commands`](https://github.com/hankchanocd/git-commands) 
+
 ```sh
 # fbr - checkout git branch
 fbr() {

@@ -175,7 +175,8 @@ A collection of color schemes based on the [base16](https://github.com/chriskemp
 <https://github.com/nicodebo/base16-fzf>
 
 ### One Dark
-```
+![](https://i.imgur.com/vAKjBlX.png)
+```sh
 export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 --color=dark
 --color=fg:-1,bg:-1,hl:#c678dd,fg+:#ffffff,bg+:#4b5263,hl+:#d858fe

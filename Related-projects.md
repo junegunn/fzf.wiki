@@ -9,6 +9,7 @@
 - https://github.com/wfxr/forgit
 - https://github.com/EfforiaKnight/fizzygit
 - https://github.com/wfxr/formarks
+- https://github.com/rockandska/fzf-obc
 
 ### Vim
 

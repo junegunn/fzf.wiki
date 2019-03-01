@@ -46,6 +46,7 @@ Table of Contents
 * [Search for academic pdfs by author, title, keywords, abstract](#search-for-academic-pdfs-by-author-title-journal-institution)
 * [BibTeX](#bibtex)
 * [Docker](#docker)
+* [buku](#buku)
 
 
 
@@ -1181,3 +1182,20 @@ function ds() {
 
   [ -n "$cid" ] && docker stop "$cid"
 }
+```
+
+### buku
+Search and open website bookmarks stored in a [buku](https://github.com/jarun/Buku) database.
+```sh
+fb() {
+    # save newline separated string into an array
+    mapfile -t website <<< "$(buku -p -f 5 | column -ts$'\t' | fzf --multi)"
+
+    # open each website
+    for i in "${website[@]}"; do
+        index="$(echo "$i" | awk '{print $1}')"
+        buku -p "$index"
+        buku -o "$index"
+    done
+}
+```

@@ -17,7 +17,11 @@
 - https://github.com/junegunn/fzf.vim
 - https://github.com/lvht/fzf-mru [based on viminfo/shada]
 - https://github.com/tweekmonster/fzf-filemru
+- https://github.com/pbogut/fzf-mru.vim [99% of MRU engine has been taken from CtrlP]
 - https://github.com/chew-z/itunes.vim [searching and playing iTunes Library]
+- https://github.com/alok/notational-fzf-vim 
+- https://github.com/fszymanski/fzf-quickfix
+- https://github.com/dominickng/fzf-session.vim
 
 ### Emacs
 

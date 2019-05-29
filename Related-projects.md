@@ -11,6 +11,7 @@
 - https://github.com/wfxr/formarks
 - https://github.com/rockandska/fzf-obc
 - https://github.com/laggardkernel/git-ignore
+- https://github.com/atsepkov/Graphene [ranger-inspired web browser]
 
 ### Vim
 

@@ -42,6 +42,7 @@
 - https://github.com/thoughtbot/pick
 - https://github.com/sgtpep/pmenu
 - https://github.com/lotabout/skim
+- https://github.com/ruyadorno/ipt
 
 ### Tools to use with fzf
 

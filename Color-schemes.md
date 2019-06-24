@@ -183,3 +183,10 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 --color=info:#98c379,prompt:#61afef,pointer:#be5046,marker:#e5c07b,spinner:#61afef,header:#61afef
 '
 ```
+
+### Nord
+![](https://i.imgur.com/hZJHhmX.png)
+```sh
+--color fg:#D8DEE9,bg:#2E3440,hl:#A3BE8C,fg+:#D8DEE9,bg+:#434C5E,hl+:#A3BE8C
+--color pointer:#E5E9F0,info:#4C566A,spinner:#4C566A,header:#4C566A,prompt:#88C0D0,marker:#D8DEE9'
+```

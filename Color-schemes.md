@@ -55,6 +55,10 @@ export FZF_DEFAULT_OPTS='
 '
 ```
 
+## Web color picker for fzf
+
+https://minsw.github.io/fzf-color-picker/
+
 ## Color schemes (256-colors)
 
 ### Red

@@ -1,5 +1,5 @@
 ```
-# b- browse chrome bookmarks
+# b - browse chrome bookmarks
 b() {
   local open ruby output
   open=xdg-open

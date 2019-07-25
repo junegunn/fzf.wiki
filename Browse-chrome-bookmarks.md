@@ -1,4 +1,4 @@
-```
+`
 # b- browse chrome bookmarks
 b() {
   local open ruby output
@@ -55,4 +55,4 @@ EORUBY
   xargs $open &>/dev/null
 
 }
-```
+`

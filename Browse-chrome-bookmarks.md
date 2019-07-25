@@ -1,4 +1,5 @@
-```## b- browse chrome bookmarks
+```
+# b- browse chrome bookmarks
 b() {
   local open ruby output
   open=xdg-open
@@ -53,4 +54,5 @@ EORUBY
   awk 'BEGIN { FS = "\t" } { print $2 }'                       |
   xargs $open &>/dev/null
 
-}```
+}
+```

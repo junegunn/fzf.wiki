@@ -16,6 +16,7 @@ Table of Contents
 * [Tags](#tags)
 * [tmux](#tmux)
 * [ASDF](#asdf)
+* [apt](#apt)
 * [Homebrew](#homebrew)
 * [v](#v)
    * [Inspired by v. Opens files in ~/.viminfo](#inspired-by-v-opens-files-in-viminfo)
@@ -724,6 +725,10 @@ vmc() {
   fi
 }
 ```
+
+### Apt
+
+[fzf-apt](https://github.com/krickelkrakel/fzf-apt): Select apt packages and build commands based on the selected packages.
 
 ### Homebrew
 

@@ -62,16 +62,16 @@ Table of Contents
 # Works only with zsh
 # Examples:
 # f mv # To move files. You can write the destination after selecting the files.
-# f 'echo Selected: '
-# f 'echo Selected music: ' --extention mp3
-# fc rm # To rm files in current directory
+# f 'echo Selected:'
+# f 'echo Selected music:' --extention mp3
+# fm rm # To rm files in current directory
 f() {
     sels=( "${(@f)$(fd "${fd_default[@]}" "${@:2}"|fz)}" )
-    test -n "$sels" && print -z -- "$1${sels[@]:q:q}"
+    test -n "$sels" && print -z -- "$1 ${sels[@]:q:q}"
 }
 
 # Like f, but not recursive.
-fc() f "$@" --max-depth 1
+fm() f "$@" --max-depth 1
 ```
 
 ### Opening files

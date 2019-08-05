@@ -66,7 +66,7 @@ Table of Contents
 # f 'echo Selected music:' --extention mp3
 # fm rm # To rm files in current directory
 f() {
-    sels=( "${(@f)$(fd "${fd_default[@]}" "${@:2}"|fz)}" )
+    sels=( "${(@f)$(fd "${fd_default[@]}" "${@:2}"|fzf)}" )
     test -n "$sels" && print -z -- "$1 ${sels[@]:q:q}"
 }
 

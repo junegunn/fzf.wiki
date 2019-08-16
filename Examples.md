@@ -17,6 +17,7 @@ Table of Contents
 * [Tags](#tags)
 * [tmux](#tmux)
 * [ASDF](#asdf)
+* [Images](#images)
 * [apt](#apt)
 * [Homebrew](#homebrew)
 * [v](#v)
@@ -762,6 +763,25 @@ vmc() {
     fi
   fi
 }
+```
+
+### Images
+
+[fzfimg](https://github.com/seebye/ueberzug/blob/master/examples/fzfimg.sh) allows to display images.  
+It's a wrapper script, so it supports the same options as fzf does.  
+Examples:  
+
+* draw the selected image `fzfimg.sh`
+* draw always the same image
+```bash
+fzfimg.sh --preview 'draw_preview /some/path/some-image.png'
+```
+* change the preview window
+```bash
+fzfimg.sh --preview-window top:80% --cycle
+fzfimg.sh --preview-window bottom:80% --reverse
+fzfimg.sh --preview-window left:50
+fzfimg.sh --preview-window right:80%
 ```
 
 ### Apt

@@ -137,7 +137,7 @@ end
 ```
 
 ### Vscode
-```
+```fish
 set -gx vscode_path "$HOME/.config/VScodium"
 set -gx vscode_command "codium"
 

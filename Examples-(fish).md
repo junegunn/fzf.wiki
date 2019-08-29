@@ -138,15 +138,23 @@ end
 
 ### Vscode
 ```fish
-set -gx vscode_path "$HOME/.config/VScodium"
-set -gx vscode_command "codium"
-
 function vsr -d "List recently opened files with vscode"
-    codium (\
-    rg -o --no-line-number  '"path": "/.*[^/]"' "$vscode_path/storage.json" \
+    set -l vscode_path "$HOME/.config/VSCodium"
+    set -l grep
+
+    if type -q rg
+        set grep rg -o --no-line-number
+    else
+        set grep grep -o
+    end
+
+    set -l selected (\
+    $grep '"path": "/.*[^/]"' "$vscode_path/storage.json" \
     | string replace -a '"path": ' '' \
     | string trim -c '"'\
-    | fzf )
+    | fzf --select-1 --exit-0 )
+
+    [ -n "$selected" ]; and codium "$selected"
 end
 ```
 

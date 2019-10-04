@@ -8,6 +8,7 @@
 - https://github.com/wfxr/formarks
 - https://github.com/rockandska/fzf-obc
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
+- https://github.com/seifferth/cite [Extract citekeys from bibtex files]
 
 ### Git
 - https://github.com/wfxr/forgit

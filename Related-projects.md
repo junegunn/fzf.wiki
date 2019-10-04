@@ -4,7 +4,6 @@
 - https://github.com/D630/fzf-contrib [discontinued]
 - https://github.com/D630/fzf-fs
 - https://github.com/uvaes/fzf-marks
-- https://github.com/jacksonfylle/ftags
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/wfxr/formarks
 - https://github.com/rockandska/fzf-obc

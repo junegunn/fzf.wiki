@@ -34,6 +34,10 @@
 
 - https://github.com/andreyorst/fzf.kak
 
+### Vis
+
+- https://github.com/guillaumecherel/vis-fzf-open
+
 ### Tmux
 - https://github.com/wfxr/tmux-fzf-url
 

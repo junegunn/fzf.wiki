@@ -11,6 +11,7 @@
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
 
 ### Git
+
 - https://github.com/wfxr/forgit
 - https://github.com/EfforiaKnight/fizzygit
 - https://github.com/laggardkernel/git-ignore
@@ -39,7 +40,13 @@
 - https://github.com/guillaumecherel/vis-fzf-open
 
 ### Tmux
+
 - https://github.com/wfxr/tmux-fzf-url
+
+### Python
+
+- https://github.com/dahlia/iterfzf
+- https://github.com/lebedov/fuzzdoc
 
 ### Similar implementations
 

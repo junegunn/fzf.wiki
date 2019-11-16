@@ -103,7 +103,7 @@ endfunction
 command! -bar Tags if !empty(tagfiles()) | call fzf#run({
 \   'source': "sed '/^\\!/d;s/\t.*//' " . join(tagfiles()) . ' | uniq',
 \   'sink':   'tag',
-\ }) | else | echo 'Preparing tags' | call system('ctags -R') | FZFTag | endif
+\ }) | else | echo 'Preparing tags' | call system('ctags -R') | Tags | endif
 ```
 
 ### Jump to tags

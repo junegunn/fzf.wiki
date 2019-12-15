@@ -1371,6 +1371,7 @@ fman() {
 ### Python Behave BDD
 
 <kbd>Tab</kbd> copy the step name.
+
 <kbd>Enter</kbd> copy the step location
 ```sh
 fbehave() {

@@ -52,7 +52,7 @@ Table of Contents
 * [buku](#buku)
 * [i3](#i3)
 * [man pages](#man-pages)
-
+* [Python Behave BDD](#python-behave-bdd)
 
 
 
@@ -1365,5 +1365,19 @@ man-find() {
 ```sh
 fman() {
     man -k . | fzf --prompt='Man> ' | awk '{print $1}' | xargs -r man
+}
+```
+
+### Python Behave BDD
+
+<kbd>Tab</kbd> copy the step name.
+<kbd>Enter</kbd> copy the step location
+```sh
+fbehave() {
+    behave "$@" -d -f steps 2> /dev/null | \
+    awk -F " *# " '/\s*(Given|When|Then|\*)/ {print $1"\t"$2}' | \
+    fzf -d "\t" --with-nth=1 \
+        --bind 'enter:execute(echo {} | cut -f2 | pbcopy )' \
+        --bind 'tab:execute(echo {} | cut -f1 | awk "{\$1=\$1};1" | pbcopy )'
 }
 ```

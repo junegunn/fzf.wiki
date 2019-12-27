@@ -48,6 +48,9 @@
 - https://github.com/dahlia/iterfzf
 - https://github.com/lebedov/fuzzdoc
 
+### Other
+- [ZFS Boot Menu - Boot environment support for Linux](https://github.com/zdykstra/zfsbootmenu)
+
 ### Similar implementations
 
 - https://github.com/mooz/percol

@@ -7,6 +7,8 @@
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/wfxr/formarks
 - https://github.com/rockandska/fzf-obc
+- https://github.com/lincheney/fzf-tab-completion
+- https://github.com/Aloxaf/fzf-tab
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
 

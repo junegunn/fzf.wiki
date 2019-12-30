@@ -5,6 +5,7 @@
 - https://github.com/D630/fzf-fs [discontinued]
 - https://github.com/uvaes/fzf-marks
 - https://github.com/DanielFGray/fzf-scripts
+- https://github.com/3hhh/fzfuncs
 - https://github.com/wfxr/formarks
 - https://github.com/rockandska/fzf-obc
 - https://github.com/lincheney/fzf-tab-completion

@@ -26,7 +26,7 @@ export FZF_DEFAULT_OPTS='
 - `dark`    Color scheme for dark 256-color terminal
 - `light`   Color scheme for light 256-color terminal
 - `16`      Color scheme for 16-color terminal
-- `bw`      No colors
+- `bw`      No colors. No further customization is allowed.
 
 #### Color configuration
 

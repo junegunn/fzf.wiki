@@ -18,6 +18,7 @@
 - https://github.com/wfxr/forgit
 - https://github.com/EfforiaKnight/fizzygit
 - https://github.com/laggardkernel/git-ignore
+- https://gitlab.com/Energy1011/omgit
 
 ### Vim
 

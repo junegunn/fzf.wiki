@@ -18,6 +18,8 @@ bindkey '^I' $fzf_default_completion
 
 Then `CTRL-T` will trigger context-aware fuzzy completion.
 
+For bash, see https://github.com/junegunn/fzf/issues/1804.
+
 ### Caveats
 
 #### `setopt vi`

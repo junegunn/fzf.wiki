@@ -13,7 +13,7 @@ Table of Contents
    * [With write to terminal capabilities](#with-write-to-terminal-capabilities)
 * [Processes](#processes)
 * [Git](#git)
-* [JRNL](#jrnl)
+* [jrnl](#jrnl)
 * [Tags](#tags)
 * [tmux](#tmux)
 * [ASDF](#asdf)
@@ -651,9 +651,9 @@ The shell plugin [`forgit`](https://github.com/wfxr/forgit) implemented most of 
 
 
 
-### JRNL
+### [jrnl](https://github.com/jrnl-org/jrnl)
 
-Suggested by [@windisch](https://github.com/windisch). Only tested under zsh.
+Suggested by [@windisch](https://github.com/windisch).
 
 ```sh
 # fjrnl - Search JRNL headlines

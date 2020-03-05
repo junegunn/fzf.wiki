@@ -46,6 +46,7 @@
 ### Tmux
 
 - https://github.com/wfxr/tmux-fzf-url
+- https://github.com/kevinhwang91/fzf-tmux-pane
 
 ### Python
 

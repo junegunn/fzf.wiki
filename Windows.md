@@ -6,7 +6,7 @@ flawlessly.
 [bin]: https://github.com/junegunn/fzf-bin/releases
 [wsl]: https://blogs.msdn.microsoft.com/wsl/
 
-### No `--height` support
+### No `--height` support before 0.21.0
 
 Windows binary does not support `--height` option which is used to start fzf in non-fullscreen mode.
 

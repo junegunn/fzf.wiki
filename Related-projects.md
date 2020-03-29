@@ -12,6 +12,7 @@
 - https://github.com/Aloxaf/fzf-tab
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
+- https://github.com/pabloariasal/zfm [bookmark files and directories in zsh]
 
 ### Git
 

@@ -31,6 +31,7 @@
 - https://github.com/alok/notational-fzf-vim 
 - https://github.com/fszymanski/fzf-quickfix
 - https://github.com/dominickng/fzf-session.vim
+- https://github.com/yuki-ycino/fzf-preview.vim
 
 ### Emacs
 

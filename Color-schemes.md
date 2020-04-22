@@ -216,11 +216,11 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 ```
 
 ### Ayu Mirage
-![](https://i.imgur.com/QvaEulq.png)
+![](https://i.imgur.com/e4vPJh7.png)
 ```sh
 export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
  --color=fg:#cbccc6,bg:#1f2430,hl:#707a8c
  --color=fg+:#707a8c,bg+:#191e2a,hl+:#ffcc66
- --color=info:#73d0ff,prompt:#707a8c,pointer:#ffcc66
+ --color=info:#73d0ff,prompt:#707a8c,pointer:#cbccc6
  --color=marker:#73d0ff,spinner:#73d0ff,header:#d4bfff'
 ```

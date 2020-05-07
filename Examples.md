@@ -1271,6 +1271,15 @@ vs(){
 ```
 
 ### Wrapper
+When you have defined an alias or wrapper for some command, you might want to inherit the completion from a parent function. Find out the completion used for your command and do:
+
+```sh
+_fzf_complete_myssh() {
+  _fzf_complete_ssh "$@"
+}
+```
+
+See also `_fzf_setup_completion` in the completion source code.
 
 ### LastPass CLI
 Search through your LastPass vault with [LastPass CLI](https://github.com/lastpass/lastpass-cli) and copy password to clipboard.

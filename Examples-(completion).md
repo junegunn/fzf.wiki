@@ -50,7 +50,7 @@ _fzf_complete_git_post() {
 }
 ```
 
-### Custom trigger-less completion
+### [BASH] Custom trigger-less completion
 
 If you want to remove the `**` trigger just for certain completions, you can achieve this like so:
 

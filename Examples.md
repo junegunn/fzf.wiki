@@ -808,7 +808,7 @@ vmi() {
   fi
 
   if [[ $lang ]]; then
-    local versions=$(asdf list-all $lang | fzf -m)
+    local versions=$(asdf list-all $lang | tail -r | fzf -m)
     if [[ $versions ]]; then
       for version in $(echo $versions);
       do; asdf install $lang $version; done;

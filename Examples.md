@@ -1456,7 +1456,7 @@ So you'll need:
 
 
 ```sh
-#!/usr/bin/env sh
+#!/usr/bin/env bash
 # fzfmenu - fzf as dmenu replacement
 
 input=$(mktemp -u --suffix .fzfmenu.input)

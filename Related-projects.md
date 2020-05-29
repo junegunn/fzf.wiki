@@ -21,6 +21,7 @@
 
 ### Git
 
+- https://github.com/bigH/git-fuzzy
 - https://github.com/wfxr/forgit
 - https://github.com/EfforiaKnight/fizzygit
 - https://github.com/laggardkernel/git-ignore

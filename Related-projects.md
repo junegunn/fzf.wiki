@@ -12,6 +12,7 @@
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
 - https://github.com/pabloariasal/zfm [bookmark files and directories in zsh]
 - https://github.com/amaya382/zsh-fzf-widgets
+- https://github.com/kazhala/dotbare [dotfile management]
 
 #### Completion
 

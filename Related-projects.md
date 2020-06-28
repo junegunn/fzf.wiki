@@ -14,6 +14,7 @@
 - https://github.com/amaya382/zsh-fzf-widgets
 - https://github.com/kazhala/dotbare [dotfile management]
 - https://github.com/ms-jpq/sad [search and replace]
+- https://github.com/SleepyBag/fuzzy-fs [file system navigation]
 
 #### Completion
 

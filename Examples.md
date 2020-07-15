@@ -55,6 +55,7 @@ Table of Contents
 * [Python Behave BDD](#python-behave-bdd)
 * [fzf as dmenu replacement](#fzf-as-dmenu-replacement)
 * [dotfiles management](#dotfiles-management)
+* [Transmission](#transmission)
 
 
 ### General
@@ -1485,3 +1486,18 @@ experience. It is inspired by forgit, but focuses on dotfiles rather than generi
 git. By default, it wraps around git bare repository but it could also be easily integrated with a symlink/GNU stow setup.
 
 ![dotbare screenshot](https://user-images.githubusercontent.com/43941510/82644470-b4a32c80-9c54-11ea-9601-d237eb98912e.gif)
+
+### Transmission
+
+zsh keybinding to select a torrent with transmission-remote.
+
+```zsh
+pick_torrent() LBUFFER="transmission-remote -t ${$({
+    for torrent in ${(f)"$(transmission-remote -l)"}; do
+        torrent_name=$torrent[73,-1]
+        [[ $torrent_name != (Name|) ]] && echo ${${${(s. .)torrent}[1]}%\*} $torrent_name
+    done
+} | fzf)%% *} -"
+zle -N pick_torrent
+bindkey '^o' pick_torrent
+```

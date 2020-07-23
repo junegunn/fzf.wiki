@@ -308,6 +308,8 @@ fif() {
 }
 ```
 
+Suggested by [@gbstan](https://github.com/gbstan)
+
 ```sh
 #!/bin/bash
 

@@ -65,6 +65,10 @@
 - https://github.com/dahlia/iterfzf
 - https://github.com/lebedov/fuzzdoc
 
+### Julia
+
+- https://github.com/Moelf/JLFzf.jl
+
 ### Other
 - [ZFS Boot Menu - Boot environment support for Linux](https://github.com/zdykstra/zfsbootmenu)
 

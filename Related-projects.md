@@ -58,7 +58,7 @@
 
 - https://github.com/wfxr/tmux-fzf-url
 - https://github.com/kevinhwang91/fzf-tmux-pane
-- https://github.com/laktak/extraktoj
+- https://github.com/laktak/extrakto
 - https://github.com/woodstok/tmux-butler
 
 ### Python

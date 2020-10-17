@@ -121,6 +121,34 @@ fo() {
 ```
 
 ```sh
+# select files with fzf and send to command.                                       
+# Put non-GUI processes in the foreground                                          
+f() {                                                                           
+    # store the files from fzf                                                  
+    IFS=$'\n' files=($(fzf --query="$2" --multi))                               
+                                                                                   
+    # if no files passed (e.g. if Esc pressed), return to terminal              
+    if [ -z "${files}" ]; then                                                  
+        return 1                                                                
+    fi                                                                          
+                                                                                
+    # send the files to a program                                               
+    # some programs should not be run as background                                
+    if ! [[ $1 =~ ^(cd)$ ]]; then                                               
+        $1 "${files[@]}" &                                                      
+    else                                                                        
+        $1 "${files[@]}"                                                        
+    fi                                                                          
+                                                                                   
+    # if the program is not on the list of GUIs (e.g. vim, cat, etc.) bring it  
+    # to foreground so we can see the output                                       
+    if ! [[ $1 =~ ^(zathura|vlc)$ ]]; then                                      
+        fg %%                                                                   
+    fi                                                                          
+}
+```
+
+```sh
 # vf - fuzzy open with vim from anywhere
 # ex: vf word1 word2 ... (even part of a file name)
 # zsh autoload function

@@ -119,7 +119,7 @@ fo() {
   fi
 }
 ```
-
+Suggested by [Matt-A-Bennett](https://github.com/Matt-A-Bennett):
 ```sh                                                                              
 # Run command/application and choose paths/files with fzf.                      
 # Always return control of the terminal to user (e.g. when opening GUIs).       
@@ -193,7 +193,6 @@ f() {
     rm ~/.fzf_tmp                                                               
 }
 ```
-Suggested by [Matt-A-Bennett](https://github.com/Matt-A-Bennett)
 
 ```sh
 # vf - fuzzy open with vim from anywhere

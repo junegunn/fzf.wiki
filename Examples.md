@@ -119,7 +119,7 @@ fo() {
   fi
 }
 ```
-Suggested by [Matt-A-Bennett](https://github.com/Matt-A-Bennett):
+Suggested by [Matt-A-Bennett](https://github.com/Matt-A-Bennett) (not tested in zsh):
 ```sh                                                                              
 # Run command/application and choose paths/files with fzf.                      
 # Always return control of the terminal to user (e.g. when opening GUIs).       

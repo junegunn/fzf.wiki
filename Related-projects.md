@@ -92,4 +92,4 @@
 ### Articles
 
 - https://medium.com/@calbertts/docker-and-fuzzy-finder-fzf-4c6416f5e0b5#.8y70iv8nx
-- http://weyl.io/blog/2018/02/24/fast-project-finding-with-fzf/ (vim)
+- https://weyl.io/2018/02/fast-project-finding-with-fzf/ (vim)

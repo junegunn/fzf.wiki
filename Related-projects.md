@@ -16,6 +16,7 @@
 - https://github.com/ms-jpq/sad [search and replace]
 - https://github.com/SleepyBag/fuzzy-fs [file system navigation]
 - https://github.com/rayiik/Fzf-bash-ide-resource [my bash manual/ide project + other useful fzf scripts]
+- https://github.com/Rasukarusan/fzf-bluetooth-connect
 
 #### Completion
 

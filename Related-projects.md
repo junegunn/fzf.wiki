@@ -33,6 +33,10 @@
 - https://github.com/laggardkernel/git-ignore
 - https://gitlab.com/Energy1011/omgit
 
+### Systemctl
+
+- https://github.com/NullSense/fuzzy-sys
+
 ### Vim
 
 - https://github.com/junegunn/fzf.vim

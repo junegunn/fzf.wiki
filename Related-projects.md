@@ -1,8 +1,8 @@
 ### Shell
 
+- https://github.com/PatrickF1/fzf.fish [Fish shell plugin]
+- https://github.com/jethrokuan/fzf [another Fish shell plugin]
 - https://github.com/atweiden/fzf-extras
-- https://github.com/D630/fzf-contrib [discontinued]
-- https://github.com/D630/fzf-fs [discontinued]
 - https://github.com/uvaes/fzf-marks
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/3hhh/fzfuncs

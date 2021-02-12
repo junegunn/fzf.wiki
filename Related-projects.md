@@ -18,6 +18,7 @@
 - https://github.com/SleepyBag/zle-fzf [useful widget for inserting command, file names and etc]
 - https://github.com/rayiik/Fzf-bash-ide-resource [my bash manual/ide project + other useful fzf scripts]
 - https://github.com/Rasukarusan/fzf-bluetooth-connect
+- https://github.com/bigH/interactively [interactively author commands - useful for awk, sed, jq]
 
 #### Completion
 

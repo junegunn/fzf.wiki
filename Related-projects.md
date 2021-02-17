@@ -19,6 +19,7 @@
 - https://github.com/rayiik/Fzf-bash-ide-resource [my bash manual/ide project + other useful fzf scripts]
 - https://github.com/Rasukarusan/fzf-bluetooth-connect
 - https://github.com/bigH/interactively [interactively author commands - useful for awk, sed, jq]
+- https://github.com/bigH/auto-sized-fzf [set sane defaults for fzf preview _dynamically_]
 
 #### Completion
 
@@ -50,7 +51,6 @@
 - https://github.com/dominickng/fzf-session.vim
 - https://github.com/yuki-ycino/fzf-preview.vim
 - https://gitlab.com/mcepl/vim-fzfspell
-- https://github.com/bigH/auto-sized-fzf [set sane defaults for fzf preview _dynamically_]
 
 ### Emacs
 

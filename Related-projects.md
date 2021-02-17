@@ -50,6 +50,7 @@
 - https://github.com/dominickng/fzf-session.vim
 - https://github.com/yuki-ycino/fzf-preview.vim
 - https://gitlab.com/mcepl/vim-fzfspell
+- https://github.com/bigH/auto-sized-fzf [set sane defaults for fzf preview _dynamically_]
 
 ### Emacs
 

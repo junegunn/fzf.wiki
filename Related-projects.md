@@ -20,10 +20,10 @@
 
 #### Bookmarks
 
-- https://github.com/uvaes/fzf-marks
-- https://github.com/wfxr/formarks
+- https://github.com/uvaes/fzf-marks [bookmark directories in bash, zsh and fish]
+- https://github.com/wfxr/formarks [bookmark directories in zsh]
 - https://github.com/pabloariasal/zfm [bookmark files and directories in zsh]
-- https://github.com/avindra/dirp [bookmark directories in bash, zsh and fish]
+- https://github.com/avindra/dirp [bookmark directories in bash, zsh, fish and rc]
 
 #### Completion
 

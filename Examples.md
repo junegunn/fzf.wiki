@@ -888,12 +888,18 @@ To search for windows and show which is currently active, add [ftwind](https://g
 vmi() {
   local lang=${1}
 
+  if [[ $platform == 'linux' ]]; then
+    local tac="tac"
+  elif [[ $platform == 'darwin' ]]; then
+    local tac="tail -r"
+  fi
+
   if [[ ! $lang ]]; then
     lang=$(asdf plugin-list | fzf)
   fi
 
   if [[ $lang ]]; then
-    local versions=$(asdf list-all $lang | tail -r | fzf -m)
+    local versions=$(asdf list-all $lang | $tac | fzf --multi)
     if [[ $versions ]]; then
       for version in $(echo $versions);
       do; asdf install $lang $version; done;

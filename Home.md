@@ -4,7 +4,7 @@
 
 ### Pages
 
-- [Examples](https://github.com/junegunn/fzf/wiki/Examples)
+- [Examples](https://github.com/junegunn/fzf/wiki/Examples) (Community-maintained)
     - Various examples for bash and zsh
     - [Examples for fish](https://github.com/junegunn/fzf/wiki/Examples-(fish))
 - [Examples (completion)](https://github.com/junegunn/fzf/wiki/Examples-(completion))

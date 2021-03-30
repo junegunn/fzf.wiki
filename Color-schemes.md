@@ -180,7 +180,7 @@ _gen_fzf_default_opts() {
 _gen_fzf_default_opts
 ```
 
-### Paper color
+### [Paper color](https://github.com/NLKNguyen/papercolor-theme)
 
 ```sh
 export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
@@ -245,3 +245,14 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 ```
 
 ![](https://raw.githubusercontent.com/BachoSeven/mydotFiles/master/pics/screens/ricing/fzf_gruvbox.png)
+
+### [SpaceCamp](https://github.com/jaredgorski/SpaceCamp)
+
+```sh
+export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
+ --color=fg:#dedede,bg:#121212,hl:#666666
+ --color=fg+:#eeeeee,bg+:#282828,hl+:#cf73e6
+ --color=info:#cf73e6,prompt:#FF0000,pointer:#cf73e6
+ --color=marker:#f0d50c,spinner:#cf73e6,header:#91aadf'
+```
+![](https://user-images.githubusercontent.com/40050527/112976973-b7798280-917f-11eb-832a-92714e156365.png)

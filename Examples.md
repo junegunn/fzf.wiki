@@ -185,6 +185,7 @@ f() {
 
     # Clean up temporary variables
     rm /tmp/fzf_tmp         
+}
 ```
 ### Opening files
 

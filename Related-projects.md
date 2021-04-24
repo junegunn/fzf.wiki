@@ -38,6 +38,7 @@
 - https://github.com/EfforiaKnight/fizzygit
 - https://github.com/laggardkernel/git-ignore
 - https://gitlab.com/Energy1011/omgit
+- https://github.com/Bhupesh-V/ugit [Undo your last git command without much effort]
 
 ### Systemctl
 

@@ -100,6 +100,7 @@
 
 ### Tools to use with fzf
 
+- https://github.com/bulletmark/cdhist
 - https://github.com/edi9999/path-extractor
 - https://github.com/genotrance/ff
 - https://github.com/wvanlint/twf

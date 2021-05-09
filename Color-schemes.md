@@ -268,4 +268,4 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 '
 ```
 
-![](https://i.imgur.com/a/CRoK2ed.png)
+![](https://raw.githubusercontent.com/marcopaganini/termschool-vim-theme/83d44adaf3e65018fb1a25fe0ad3a3a89415ce85/images/termschool.png)

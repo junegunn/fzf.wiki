@@ -86,7 +86,7 @@
 - https://github.com/Moelf/JLFzf.jl
 
 ### Other
-- [ZFS Boot Menu - Boot environment support for Linux](https://github.com/zdykstra/zfsbootmenu)
+- [ZFSBootMenu - ZFS Boot environment support for Linux](https://github.com/zbm-dev/zfsbootmenu)
 
 ### Similar implementations
 

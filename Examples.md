@@ -53,7 +53,7 @@ Table of Contents
 * [i3](#i3)
 * [man pages](#man-pages)
 * [Python Behave BDD](#python-behave-bdd)
-* [fzf as rofi replacement](#fzf as rofi replacement)
+* [fzf as rofi replacement](#fzf-as-rofi-replacement)
 * [fzf as dmenu replacement](#fzf-as-dmenu-replacement)
 * [dotfiles management](#dotfiles-management)
 * [Transmission](#transmission)

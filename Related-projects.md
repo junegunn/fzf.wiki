@@ -87,6 +87,7 @@
 
 ### Other
 - [ZFSBootMenu - ZFS Boot environment support for Linux](https://github.com/zbm-dev/zfsbootmenu)
+- [Homebrew support](https://github.com/thirteen37/fzf-brew)
 
 ### Similar implementations
 

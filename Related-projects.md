@@ -57,6 +57,10 @@
 - https://github.com/yuki-ycino/fzf-preview.vim
 - https://gitlab.com/mcepl/vim-fzfspell
 
+### VS Code
+
+- https://github.com/tomrijndorp/vscode-finditfaster [faster file picker using fzf and rg]
+
 ### Emacs
 
 - https://github.com/bling/fzf.el

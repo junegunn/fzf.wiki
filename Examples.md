@@ -409,7 +409,7 @@ FZF_DEFAULT_COMMAND="rg --files" fzf \
   -m \
   -e \
   --ansi \
-  --phony \
+  --disabled \
   --reverse \
   --bind "ctrl-a:select-all" \
   --bind "f12:execute-silent:(subl -b {})" \

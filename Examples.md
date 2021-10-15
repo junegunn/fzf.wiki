@@ -1374,16 +1374,14 @@ fmpc() {
 
 #### fmui
 
-[fmui](https://github.com/seebye/fmui) is a user interface for mpd using mpc and fzf.
+[fmui](https://github.com/seebye/fmui) is a configurable fzf mpd user interface using mpc.
 
 ![](https://github.com/seebye/fmui/raw/master/media/4.png)
 ![](https://github.com/seebye/fmui/raw/master/media/1.png)
-![](https://github.com/seebye/fmui/raw/master/media/2.png)
-![](https://github.com/seebye/fmui/raw/master/media/3.png)
 
 #### clerk
 
-[clerk](https://github.com/carnager/clerk) is an MPD client using rofi or fzf.
+[clerk](https://github.com/carnager/clerk) is a simple MPD client using rofi or fzf.
 
 ![](https://camo.githubusercontent.com/58bc51b41274d612f8e6fd4bc9609a5864102e3a/68747470733a2f2f7069632e35333238302e64652f636c65726b2e706e67)
 

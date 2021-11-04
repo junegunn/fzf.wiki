@@ -84,6 +84,7 @@
 - https://github.com/kevinhwang91/fzf-tmux-pane
 - https://github.com/laktak/extrakto
 - https://github.com/woodstok/tmux-butler
+- <https://github.com/thuanpham2311/tmux-fzf-session-switch> [when you have ton of ton session]
 
 ### Python
 

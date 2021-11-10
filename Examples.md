@@ -1879,10 +1879,5 @@ selected_emoji=$(echo $emojis | fzf)
 echo $selected_emoji
 ```
 
-```sh
-echo $selected_emoji | pbcopy
-```
-
-
 
 

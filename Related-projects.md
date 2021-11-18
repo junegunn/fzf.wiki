@@ -116,6 +116,7 @@
 - https://github.com/genotrance/ff
 - https://github.com/wvanlint/twf
 - https://github.com/ajeetdsouza/zoxide
+- https://gist.github.com/1kko/c1ef1afc7cbfb8712146bbe3a767d395
 
 ### Articles
 

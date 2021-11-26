@@ -3,7 +3,7 @@ components of the project do not work on Windows. You might want to consider
 installing fzf on [Windows Subsystem for Linux][wsl] where everything runs
 flawlessly.
 
-[bin]: https://linkify.me/OHMyfdI
+[bin]: https://github.com/junegunn/fzf-bin/releases
 [wsl]: https://blogs.msdn.microsoft.com/wsl/
 
 ### No `--height` support before 0.21.0

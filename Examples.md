@@ -986,7 +986,7 @@ fzfimg.sh --preview-window right:80%
 ```sh
 # Install (one or multiple) selected application(s)
 # using "brew search" as source input
-# mnemonic [B]rew [I]nstall [P]lugin
+# mnemonic [B]rew [I]nstall [P]ackage
 bip() {
   local inst=$(brew search “$@" | fzf -m)
 
@@ -1000,7 +1000,7 @@ bip() {
 
 ```sh
 # Update (one or multiple) selected application(s)
-# mnemonic [B]rew [U]pdate [P]lugin
+# mnemonic [B]rew [U]pdate [P]ackage
 bup() {
   local upd=$(brew leaves | fzf -m)
 
@@ -1013,7 +1013,7 @@ bup() {
 
 ```sh
 # Delete (one or multiple) selected application(s)
-# mnemonic [B]rew [C]lean [P]lugin (e.g. uninstall)
+# mnemonic [B]rew [C]lean [P]ackage (e.g. uninstall)
 bcp() {
   local uninst=$(brew leaves | fzf -m)
 

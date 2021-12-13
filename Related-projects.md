@@ -42,7 +42,7 @@
 
 ### Systemctl
 
-- https://github.com/NullSense/fuzzy-sys
+- https://github.com/joehillen/sysz
 
 ### Vim
 

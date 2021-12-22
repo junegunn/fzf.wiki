@@ -5,7 +5,6 @@
 - https://github.com/atweiden/fzf-extras
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/3hhh/fzfuncs
-- https://github.com/rockandska/fzf-obc
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
 - https://github.com/amaya382/zsh-fzf-widgets
@@ -27,6 +26,7 @@
 
 #### Completion
 
+- https://github.com/rockandska/fzf-obc
 - https://github.com/lincheney/fzf-tab-completion
 - https://github.com/Aloxaf/fzf-tab
 - https://github.com/chitoku-k/fzf-zsh-completions

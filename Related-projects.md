@@ -16,6 +16,7 @@
 - https://github.com/Rasukarusan/fzf-bluetooth-connect
 - https://github.com/bigH/interactively [interactively author commands - useful for awk, sed, jq]
 - https://github.com/bigH/auto-sized-fzf [set sane defaults for fzf preview _dynamically_]
+- https://github.com/krakozaure/fzg [use fzf with a configuration file]
 
 #### Bookmarks
 

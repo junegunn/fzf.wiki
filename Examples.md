@@ -1379,6 +1379,8 @@ fmpc() {
 
 ![](https://github.com/seebye/fmui/raw/master/media/4.png)
 ![](https://github.com/seebye/fmui/raw/master/media/1.png)
+![](https://github.com/seebye/fmui/raw/master/media/2.png)
+![](https://github.com/seebye/fmui/raw/master/media/3.png)
 
 #### clerk
 

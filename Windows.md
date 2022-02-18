@@ -55,3 +55,6 @@ https://github.com/jesse23/with
 
 ### Windows wrapper for fzf
 https://github.com/genotrance/ff
+
+### Integration with Clink
+https://github.com/chrisant996/clink-fzf

@@ -434,8 +434,9 @@ Suggested by [@knoxknox](https://github.com/knoxknox)
 
 [[ -n $1 ]] && cd $1 # go to provided folder or noop
 typeset AG_DEFAULT_COMMAND="ag -i -l --hidden"
+typeset IFS=$'\n'
 typeset selected=($(
-fzf \
+      fzf \
       -m \
       -e \
       --ansi \

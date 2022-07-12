@@ -959,7 +959,7 @@ kubectl get pods <tab><tab>
 Notes:
 
 This will make all kubectl commands use fzf for completion.<br>
-This was tested with:
+This was tested with (should work with all commands):
 
 - [x] version `v1.23.6`
 - [x] bash

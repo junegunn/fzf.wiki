@@ -87,6 +87,9 @@
 - https://github.com/woodstok/tmux-butler
 - <https://github.com/thuanpham2311/tmux-fzf-session-switch> [when you have ton of ton session]
 
+### Ranger
+- https://github.com/MuXiu1997/ranger-fzf-filter
+
 ### Python
 
 - https://github.com/dahlia/iterfzf

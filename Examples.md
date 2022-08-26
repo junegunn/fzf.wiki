@@ -593,7 +593,7 @@ _fzf_history_msys2() {
       >\"${WORK_DIR}\"/stdout
   " || return
 
-  READLINE_LINE=$(sed -E 's|.*\s||' "${WORK_DIR}"/stdout)
+  READLINE_LINE=$(sed -E 's|^[0-9]*\s*||' "${WORK_DIR}"/stdout)
   if [[ -z "${READLINE_POINT}" ]]; then
     echo "${READLINE_LINE}"
   else

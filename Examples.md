@@ -588,9 +588,9 @@ _fzf_history_msys2() {
       >"${WORK_DIR}"/stdin || return
   winpty -- bash -c "
     set -o pipefail
-    cat \"${WORK_DIR}\"/stdin | \
+    cat '${WORK_DIR}'/stdin | \
     FZF_DEFAULT_OPTS='${FZF_OPTS}' fzf --query '${READLINE_LINE}' \
-      >\"${WORK_DIR}\"/stdout
+      >'${WORK_DIR}'/stdout
   " || return
 
   READLINE_LINE=$(sed -E 's|^[0-9]*\s*||' "${WORK_DIR}"/stdout)

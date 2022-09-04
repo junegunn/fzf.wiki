@@ -40,6 +40,7 @@
 - https://github.com/laggardkernel/git-ignore
 - https://gitlab.com/Energy1011/omgit
 - https://github.com/Bhupesh-V/ugit [Undo your last git command without much effort]
+- https://github.com/gennaro-tedesco/gh-f [the ultimate compact fzf gh extension]
 
 ### Systemctl
 

@@ -1473,7 +1473,7 @@ fi
 
 ### Flatpak
 #### flatpak-widget (for zsh)
-
+![](https://user-images.githubusercontent.com/114978689/201288486-af070edc-b1c4-4535-bb48-1d51453f501d.png)
 ```sh
 # CLR=$(for i in {0..7}; do echo "tput setaf $i"; done)
 BLK=\$(tput setaf 0); RED=\$(tput setaf 1); GRN=\$(tput setaf 2); YLW=\$(tput setaf 3); BLU=\$(tput setaf 4); 

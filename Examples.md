@@ -17,7 +17,6 @@ Table of Contents
   * [Systemctl units](#systemctl-units)
   * [man pages](#man-pages)
 * Package management
-  * [apt](#apt)
   * [Pacman/Yay](#pacman)
   * [NPM](#npm)
   * [Homebrew](#homebrew)
@@ -1188,10 +1187,6 @@ fzfimg.sh --preview-window left:50
 fzfimg.sh --preview-window right:80%
 ```
 
-### Apt
-
-[fzf-apt](https://github.com/krickelkrakel/fzf-apt): Select apt packages and build commands based on the selected packages.
-
 ### Homebrew
 
 ```sh
@@ -1841,15 +1836,6 @@ fmpc() {
   [ -n "$song_position" ] && mpc -q play $song_position
 }
 ```
-
-#### fmui
-
-[fmui](https://github.com/seebye/fmui) is a configurable fzf mpd user interface using mpc.
-
-![](https://github.com/seebye/fmui/raw/master/media/4.png)
-![](https://github.com/seebye/fmui/raw/master/media/1.png)
-![](https://github.com/seebye/fmui/raw/master/media/2.png)
-![](https://github.com/seebye/fmui/raw/master/media/3.png)
 
 #### clerk
 

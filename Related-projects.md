@@ -6,6 +6,7 @@
 - https://github.com/DanielFGray/fzf-scripts
 - https://github.com/3hhh/fzfuncs
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
+- https://github.com/msprev/fzf-bibtex [extract citations and pretty print entries from bibtex files]
 - https://github.com/seifferth/cite [extract citekeys from bibtex files]
 - https://github.com/amaya382/zsh-fzf-widgets
 - https://github.com/kazhala/dotbare [dotfile management]

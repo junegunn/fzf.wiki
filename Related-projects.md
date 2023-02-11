@@ -32,6 +32,7 @@
 - https://github.com/lincheney/fzf-tab-completion
 - https://github.com/Aloxaf/fzf-tab
 - https://github.com/chitoku-k/fzf-zsh-completions
+- https://github.com/leo-arch/clifm [[TAB completion for the **clifm** file manager](https://github.com/leo-arch/clifm/wiki/Specifics#expansions-completions-and-suggestions), including [file previews](https://github.com/leo-arch/clifm/wiki/Specifics#tab-completion-with-file-previews)]
 
 ### Git
 

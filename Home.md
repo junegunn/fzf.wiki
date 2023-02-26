@@ -14,7 +14,7 @@
 
 ### Articles
 
-- [Key bindings for git with fzf](https://junegunn.kr/2016/07/fzf-git/)
+- [Key bindings for git with fzf](https://github.com/junegunn/fzf-git.sh)
 - [Browsing Chrome history with fzf](http://junegunn.kr/2015/04/browsing-chrome-history-with-fzf/)
 - [Browsing Chrome bookmarks with fzf](http://junegunn.kr/2015/04/browsing-chrome-bookmarks-with-fzf/)
 - [fzf screencasts by gotbletu](https://www.youtube.com/playlist?list=PLqv94xWU9zZ2fMsMMDF4PjtNHCeBFbggD)

@@ -2164,7 +2164,7 @@ fman() {
 export MANPAGER="sh -c 'col -bx | bat -l man -p --paging always'"
 ```
 
-Same as above, but for Termux (Android). man -k behaves differently in Android.
+Same as above, but for Termux (Android). man -k behaves differently in Termux, compared to Ubuntu.
 ```sh
 #!/data/data/com.termux/files/usr/bin/bash
 export MANPAGER=~/bin/pman

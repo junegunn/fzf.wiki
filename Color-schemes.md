@@ -286,3 +286,14 @@ export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
 ```
 
 ![](https://raw.githubusercontent.com/marcopaganini/termschool-vim-theme/83d44adaf3e65018fb1a25fe0ad3a3a89415ce85/images/termschool.png)
+
+### Zenwritten aka [Zenbonse.nvim](https://github.com/mcchrish/zenbones.nvim), monochrome, no color
+
+```sh
+export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS'
+    --color=fg:#353535,bg:#eeeeee,hl:#353535
+    --color=fg+:#353535,bg+:#e8e8e8,hl+:#353535
+    --color=info:#353535,prompt:#353535,pointer:#353535
+    --color=marker:#353535,spinner:#353535,header:#353535'
+```
+![image](https://user-images.githubusercontent.com/40050527/235365609-356e2a4d-7016-43b0-a8ca-9c25088e5027.png)

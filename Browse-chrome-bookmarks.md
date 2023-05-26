@@ -1,4 +1,4 @@
-```
+```ruby
 # b - browse chrome bookmarks
 b() {
   local open ruby output

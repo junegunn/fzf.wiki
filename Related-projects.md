@@ -98,6 +98,10 @@
 - https://github.com/dahlia/iterfzf
 - https://github.com/lebedov/fuzzdoc
 
+### JavaScript
+
+- https://github.com/theurgi/fzf-ecma [Node.js and Bun bindings with TypeScript support]
+
 ### Julia
 
 - https://github.com/Moelf/JLFzf.jl

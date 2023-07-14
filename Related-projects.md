@@ -44,6 +44,10 @@
 - https://github.com/Bhupesh-V/ugit [Undo your last git command without much effort]
 - https://github.com/gennaro-tedesco/gh-f [the ultimate compact fzf gh extension]
 
+### Terraform
+
+- https://github.com/opserve/terraform-target [fzf-based wrapper for Terraform resources targeting]
+
 ### Systemctl
 
 - https://github.com/joehillen/sysz

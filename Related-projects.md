@@ -25,6 +25,7 @@
 - https://github.com/wfxr/formarks [bookmark directories in zsh]
 - https://github.com/pabloariasal/zfm [bookmark files and directories in zsh]
 - https://github.com/avindra/dirp [bookmark directories in bash, zsh, fish and rc]
+- https://github.com/thenbe/fzf-raindrop [web bookmarks]
 
 #### Completion
 

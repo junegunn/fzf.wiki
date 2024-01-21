@@ -1,3 +1,7 @@
+### Theme generator
+
+- https://vitormv.github.io/fzf-themes/
+
 ### Shell
 
 - https://github.com/PatrickF1/fzf.fish [Fish shell plugin]

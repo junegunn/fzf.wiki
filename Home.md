@@ -15,8 +15,6 @@
 ### Articles
 
 - [Key bindings for git with fzf](https://github.com/junegunn/fzf-git.sh)
-- [Browsing Chrome history with fzf](http://junegunn.kr/2015/04/browsing-chrome-history-with-fzf/)
-- [Browsing Chrome bookmarks with fzf](http://junegunn.kr/2015/04/browsing-chrome-bookmarks-with-fzf/)
 - [fzf screencasts by gotbletu](https://www.youtube.com/playlist?list=PLqv94xWU9zZ2fMsMMDF4PjtNHCeBFbggD)
 - [Fuzzy bookmarks for your shell](http://dmitryfrank.com/articles/shell_shortcuts)
 - [Fuzzy bookmarks for zsh](https://github.com/kurkale6ka/zsh/#fuzzy-cd-based-on-bookmarks)

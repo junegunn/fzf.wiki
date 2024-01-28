@@ -22,6 +22,7 @@
 - https://github.com/bigH/interactively [interactively author commands - useful for awk, sed, jq]
 - https://github.com/bigH/auto-sized-fzf [set sane defaults for fzf preview _dynamically_]
 - https://github.com/krakozaure/fzg [use fzf with a config file + others goodies]
+- https://github.com/mrcnski/compnav [complete shell navigation, integrates really nicely with fzf]
 
 #### Bookmarks
 

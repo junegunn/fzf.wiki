@@ -1,17 +1,11 @@
-## Changing the layout
+## Changing the display mode
 
 The key bindings use `--height 40%` option to display fzf finder below your cursor, but it's configurable.
 
-If you prefer to run fzf in full screen mode, add `--no-height` to your `$FZF_DEFAULT_OPTS` like follows:
+If you prefer to run fzf in fullscreen mode, add `--no-height` to your `$FZF_DEFAULT_OPTS` like follows:
 
 ```sh
 export FZF_DEFAULT_OPTS='--no-height --no-reverse'
-```
-
-Or if you prefer to start in a tmux split pane, set `$FZF_TMUX` to `1`.
-
-```sh
-export FZF_TMUX=1
 ```
 
 ## `CTRL-T`

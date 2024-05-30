@@ -116,6 +116,10 @@
 
 - https://github.com/Moelf/JLFzf.jl
 
+### GDB
+
+- https://github.com/lebr0nli/GEP [Enhances GDB with fzf-based history search, auto-completion, and more features]
+
 ### Other
 - [ZFSBootMenu - ZFS Boot environment support for Linux](https://github.com/zbm-dev/zfsbootmenu)
 - [Homebrew support](https://github.com/thirteen37/fzf-brew)

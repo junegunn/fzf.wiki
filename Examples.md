@@ -16,6 +16,7 @@ Table of Contents
   * [dotfiles management](#dotfiles-management)
   * [Systemctl units](#systemctl-units)
   * [man pages](#man-pages)
+  * [Slurm](#slurm)
 * Package management
   * [Pacman/Yay](#pacman)
   * [NPM](#npm)

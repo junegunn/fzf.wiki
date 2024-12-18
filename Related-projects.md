@@ -134,6 +134,7 @@
 - https://github.com/sgtpep/pmenu
 - https://github.com/lotabout/skim
 - https://github.com/ruyadorno/ipt
+- https://github.com/charmbracelet/gum#filter
 
 ### Tools to use with fzf
 

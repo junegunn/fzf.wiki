@@ -8,6 +8,7 @@
 - https://github.com/jethrokuan/fzf [another Fish shell plugin]
 - https://github.com/atweiden/fzf-extras
 - https://github.com/DanielFGray/fzf-scripts
+- https://github.com/blackdaemon/fzf-scripts
 - https://github.com/3hhh/fzfuncs
 - https://github.com/atsepkov/Graphene [ranger-inspired web browser]
 - https://github.com/msprev/fzf-bibtex [extract citations and pretty print entries from bibtex files]

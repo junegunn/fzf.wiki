@@ -125,6 +125,7 @@
 ### Other
 - [ZFSBootMenu - ZFS Boot environment support for Linux](https://github.com/zbm-dev/zfsbootmenu)
 - [Homebrew support](https://github.com/thirteen37/fzf-brew)
+- https://github.com/m0squdev/apf [TUI package manager for managing Pacman, AUR, and Flatpak packages on Arch Linux]
 
 ### Similar implementations
 

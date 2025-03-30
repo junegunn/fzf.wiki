@@ -1480,7 +1480,7 @@ fzf-flatpak-install-widget() {
     };
     print blu bld $2" -" res app_info "|" $1
     }' \
-  | column -t -s "|" -R 3 \
+  | column -t -s "|" -R0 \
   | fzf \
     --ansi \
     --with-nth=1.. \

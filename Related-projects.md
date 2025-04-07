@@ -51,6 +51,7 @@
 - https://gitlab.com/Energy1011/omgit
 - https://github.com/Bhupesh-V/ugit [Undo git commands. Support for more than 20 git scenarios]
 - https://github.com/gennaro-tedesco/gh-f [the ultimate compact fzf gh extension]
+- https://github.com/mheuvel-dev/fzf-git-recover [Search for deleted files using git-recover]
 
 ### Terraform
 

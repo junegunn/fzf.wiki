@@ -259,6 +259,8 @@ vg() {
 }
 ```
 
+Use `Cmd-k` to open any file and change to any directory, from anywhere: [cmdk](https://github.com/mieubrisse/cmdk) ([Bash code](https://github.com/mieubrisse/cmdk/blob/main/cmdk.sh)) 
+
 ### Changing directory
 
 ```sh

@@ -65,6 +65,10 @@ export FZF_DEFAULT_OPTS='
 
 ## Web color picker for fzf
 
+https://vitormv.github.io/fzf-themes/
+
+and
+
 https://minsw.github.io/fzf-color-picker/
 
 ## Color schemes (256-colors)

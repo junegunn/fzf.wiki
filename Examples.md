@@ -683,6 +683,20 @@ FZF-EOF"
 }
 ```
 ```sh
+# fshowall - git commit browser with filenames powered by "--read0" option and Perl
+# $zero in argument string of Perl is used for seperating lines and removing first empty line.
+fshowall() {
+  git log --name-only "--date=format:%Y/%m/%d(%a) %T" "$@" |
+  perl -pe 's/^\s+(\S.*)$/ \x1B[32m$1\x1B[m/; s/^\s+//; s/^Author:\s*(\S.*)\n//i; s/^Date:\s*(\S.*)\n/ \@\x1B[36m$1\x1B[m/i; s/^commit ([0-9a-f]{10}).+\n$/$zero\* \x1B[33m$1\x1B[m/i; s/^([^*].+)\n/ $1/; $zero=chr(0);' |
+  fzf --read0 --wrap --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
+      --bind "ctrl-m:execute:
+                (grep -o '[a-f0-9]\{10\}' | head -1 |
+                xargs -I % sh -c 'git show --color=always % | less -R') << 'FZF-EOF'
+                {}
+FZF-EOF"
+}
+```
+```sh
 alias glNoGraph='git log --color=always --format="%C(auto)%h%d %s %C(black)%C(bold)%cr% C(auto)%an" "$@"'
 _gitLogLineToHash="echo {} | grep -o '[a-f0-9]\{7\}' | head -1"
 _viewGitLogLine="$_gitLogLineToHash | xargs -I % sh -c 'git show --color=always % | diff-so-fancy'"

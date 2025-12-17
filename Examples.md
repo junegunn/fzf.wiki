@@ -983,7 +983,7 @@ command -v fzf >/dev/null 2>&1 && {
 # FISH
 # Tested kubectl version `v1.34.1`
 type -q fzf >/dev/null 2>&1 && {
-    kubectl completion fish | sed 's/-a \'\$__kubectl_comp_results\'$/-a \'(printf "%s\\\n" $__kubectl_comp_results | fzf --multi=0)\'/g' | source
+    kubectl completion fish | sed 's#-a \'\$__kubectl_comp_results\'$#-a \'(printf "%s\\\n" $__kubectl_comp_results | fzf --multi=0)\'#g' | source
 }
 ```
 Put this in your `.bashrc` or `.zshrc` instead of:

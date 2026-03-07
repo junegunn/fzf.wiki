@@ -2222,7 +2222,7 @@ man-find() {
 
 ```sh
 fman() {
-    man -k . | fzf --prompt='Man> ' | awk '{print $1}' | xargs -r man
+    man -k . | fzf --prompt='Man> ' | cut -d' ' -f1 | xargs -r man
 }
 ```
 

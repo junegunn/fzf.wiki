@@ -683,15 +683,20 @@ FZF-EOF"
 }
 ```
 ```sh
-# fshow_name_only - git commit browser with filenames powered by "--read0" option and Perl
-# $zero in argument string of Perl is used for seperating lines and removing first empty line.
-fshow_name_only() {
-  git log --name-only "--date=format:%Y/%m/%d(%a) %T" "$@" |
-  perl -pe 's/^\s+(\S.*)$/ \x1B[32m$1\x1B[m/; s/^\s+//; s/^Author:\s*(\S.*)\n//i; s/^Date:\s*(\S.*)\n/ \@\x1B[36m$1\x1B[m/i; s/^commit ([0-9a-f]{10}).+\n$/$zero\* \x1B[33m$1\x1B[m/i; s/^([^*].+)\n/ $1/; $zero=chr(0);' |
+# fshow_name_status - git commit browser with file status
+# powered by "--read0" option and $zero in argument string of Perl is used for seperating lines and removing first empty line.
+# 'git-delta (delta)' is available for 'git show' pager instead of less, if possible.
+fshow_name_status() {
+  local pager="less -R"
+  if command -v delta &> /dev/null ; then
+    pager="delta --paging always"
+  fi
+  git log --name-status "--date=format:%Y/%m/%d(%a) %T" "$@" |
+    perl -pe 's/^\s+(\S.*)$/ \x1B[32m$1\x1B[m/; s/^\s+//; s/^Author:\s*(\S.*)\n//i; s/^Date:\s*(\S.*)\n/ \@\x1B[36m$1\x1B[m/i; s/^commit ([0-9a-f]{10}).+\n$/$zero\* \x1B[33m$1\x1B[m/i; s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m:$1:\x1B[m$2/gm; s/^([^*].+)\n/ $1/; $zero=chr(0);' |
   fzf --read0 --wrap --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
       --bind "ctrl-m:execute:
                 (grep -o '[a-f0-9]\{10\}' | head -1 |
-                xargs -I % sh -c 'git show --color=always % | less -R') << 'FZF-EOF'
+                xargs -I % sh -c 'git show --color=always % | $pager') << 'FZF-EOF'
                 {}
 FZF-EOF"
 }

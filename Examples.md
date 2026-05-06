@@ -684,24 +684,30 @@ FZF-EOF"
 ```
 ```sh
 # fshow_name_status - git commit browser with file status
-# powered by "--read0" option and $zero in argument string of Perl is used for seperating lines and removing first empty line.
+# powered by "--read0" option and Perl.
 # delta (git-delta) with 'less -I' is available for 'git show' pager, if possible.
 fshow_name_status() {
   local pager="less -I -R"
   if command -v delta &> /dev/null ; then
     pager="delta --paging always --pager \"$pager\""
   fi
-  git log --name-status "--date=format:%Y/%m/%d(%a) %T" "$@" |
-  perl -pe 's/^\s+(\S.*)$/ \x1B[32m$1\x1B[m/; s/^\s+//; s/^Author:\s*(\S.*)\n/\x1B[35m$1\x1B[m/i; s/^Date:\s*(\S.*)\n/\x1B[36m$1\x1B[m/i; s/^commit ([0-9a-f]{10}).+\n$/$zero\* \x1B[33m$1\x1B[m/i; s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m$1:\x1B[m$2/gm; s/^([^*].+)\n/ $1/; $zero=chr(0);' |
-  perl -0 -pe 's/(\x1B\[35m[^\x1B]+\x1B\[m)(\x1B\[36m[^\x1B]+\x1B\[m)/ \@$2 $1/g' |
+  git log --color=always --name-status --date="format:%Y/%m/%d(%a) %T" --format="%x00%C(auto)%H %Creset@%C(cyan)%ad%C(auto)%d%C(magenta) %an <%ae>%x02%C(green)%B%Creset%x03" "$@" |
+  perl -0 -ne \
+    'if (m/\x02([^\x03]+)\x03/) { $s = $1; $s =~ s/[\r\n]+/ /gi; $_ =~ s/\x02([^\x03]+)\x03/ $s\x03/; };
+     if (m/\x03([^\x03]+)$/) { $s = $1; $s =~ s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m$1:\x1B[m$2/gm; $s =~ s/^([^*].+)\r?\n/$1 /gm; s/\x03([^\x03]+)$/$s/; };
+     s/\r?\n//sg;
+     if (m/^.*[^\x00]\x00?$/) { print $_; }' |
   fzf --read0 --wrap --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
       --bind "ctrl-m:execute:
-                (grep -o '[a-f0-9]\{10\}' | head -1 |
+                (grep -o '[a-f0-9]\{7\}' | head -1 |
                 xargs -I % sh -c 'git show --color=always % | $pager') << 'FZF-EOF'
                 {}
 FZF-EOF"
 }
 ```
+Screenshot of **fshow_name_status** is as follows.<br/>
+<img width="900" height="372" alt="20260506-132409-259" src="https://github.com/user-attachments/assets/671e4078-d347-4a79-b5b1-8ba954ef7025" /><br/>
+
 ```sh
 alias glNoGraph='git log --color=always --format="%C(auto)%h%d %s %C(black)%C(bold)%cr% C(auto)%an" "$@"'
 _gitLogLineToHash="echo {} | grep -o '[a-f0-9]\{7\}' | head -1"

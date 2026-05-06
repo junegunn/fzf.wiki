@@ -686,7 +686,7 @@ FZF-EOF"
 # fshow_name_status - git commit browser with file status
 # powered by "--read0" option and Perl.
 # delta (git-delta) with 'less -I' is available for 'git show' pager, if possible.
-# e.g. exact-match mode query '@2026', '#(', ':A:' may be available for year 2026, ref names, added file.
+# e.g. query '@2026', '#(', ':A:' may be available for year 2026, ref names, added file.
 fshow_name_status() {
   local pager="less -I -R"
   if command -v delta &> /dev/null ; then
@@ -699,7 +699,7 @@ fshow_name_status() {
      if (m/\x03([^\x03]+)$/) { $s = $1; $s =~ s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m:$1:\x1B[m$2/gm; $s =~ s/^([^*].+)\r?\n/$1 /gm; s/\x03([^\x03]+)$/$s/; };
      s/\r?\n//sg;
      if (m/^.*[^\x00]\x00?$/) { print $_; }' |
-  fzf --read0 --wrap --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
+  fzf --read0 --wrap --exact --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
       --bind "ctrl-m:execute:
                 (grep -o '[a-f0-9]\{7\}' | head -1 |
                 xargs -I % sh -c 'git show --color=always % | $pager') << 'FZF-EOF'

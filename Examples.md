@@ -686,15 +686,17 @@ FZF-EOF"
 # fshow_name_status - git commit browser with file status
 # powered by "--read0" option and Perl.
 # delta (git-delta) with 'less -I' is available for 'git show' pager, if possible.
+# e.g. exact-match mode query '@2026', '#(', ':A:' may be available for year 2026, ref names, added file.
 fshow_name_status() {
   local pager="less -I -R"
   if command -v delta &> /dev/null ; then
     pager="delta --paging always --pager \"$pager\""
   fi
-  git log --color=always --name-status --date="format:%Y/%m/%d(%a) %T" --format="%x00%C(auto)%H %Creset@%C(cyan)%ad%C(auto)%d%C(magenta) %an <%ae>%x02%C(green)%B%Creset%x03" "$@" |
+  git log --color=always --name-status --date="format:%Y/%m/%d(%a) %T" --format="%x00%C(auto)%H %Creset@%C(cyan)%ad%x01%C(auto)%d%x01%C(magenta) %an <%ae>%x02%C(green)%B%Creset%x03" "$@" |
   perl -0 -ne \
-    'if (m/\x02([^\x03]+)\x03/) { $s = $1; $s =~ s/[\r\n]+/ /gi; $_ =~ s/\x02([^\x03]+)\x03/ $s\x03/; };
-     if (m/\x03([^\x03]+)$/) { $s = $1; $s =~ s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m$1:\x1B[m$2/gm; $s =~ s/^([^*].+)\r?\n/$1 /gm; s/\x03([^\x03]+)$/$s/; };
+    'if (m/\x01([^\x01]*)\x01/) { $s = $1; $s =~ s/\(/#\(/; $_ =~ s/\x01([^\x01]*)\x01/$s/; };
+     if (m/\x02([^\x03]+)\x03/) { $s = $1; $s =~ s/[\r\n]+/ /gi; $_ =~ s/\x02([^\x03]+)\x03/ $s\x03/; };
+     if (m/\x03([^\x03]+)$/) { $s = $1; $s =~ s/^([ACDMRTUXB])\S*\s+(\S.+)/\x1B[94m:$1:\x1B[m$2/gm; $s =~ s/^([^*].+)\r?\n/$1 /gm; s/\x03([^\x03]+)$/$s/; };
      s/\r?\n//sg;
      if (m/^.*[^\x00]\x00?$/) { print $_; }' |
   fzf --read0 --wrap --ansi --no-sort --reverse --tiebreak=index --bind=ctrl-s:toggle-sort \
@@ -706,7 +708,7 @@ FZF-EOF"
 }
 ```
 Screenshot of **fshow_name_status** is as follows.<br/>
-<img width="900" height="372" alt="20260506-132409-259" src="https://github.com/user-attachments/assets/671e4078-d347-4a79-b5b1-8ba954ef7025" /><br/>
+<img width="878" height="372" alt="20260506-191036-937" src="https://github.com/user-attachments/assets/c1940d34-f794-40bd-9c6a-e2d4d6af397c" /><br/>
 
 ```sh
 alias glNoGraph='git log --color=always --format="%C(auto)%h%d %s %C(black)%C(bold)%cr% C(auto)%an" "$@"'

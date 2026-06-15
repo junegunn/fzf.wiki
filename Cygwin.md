@@ -1,11 +1,24 @@
-On Cygwin or MSYS2 (as used by Git Bash), the `install` script will download the prebuilt fzf binary for Windows platform. 
-Since Fzf 0.53 and Mintty 3.4.5, it runs on mintty, the default terminal emulator shipped with Cygwin, out of the box.
-For FZF < 0.53, one had to add `--no-height` to `fzf` and
+On Cygwin or MSYS2 (as used by Git Bash), the `install` script will download the
+prebuilt fzf binary for the Windows platform.
 
-- configure the environment variable `MSYS` to include `enable_pcon` on mintty > 3.4.5
-- call `fzf` with `winpty` such as suggested [here](https://github.com/junegunn/fzf/issues/2798#issuecomment-2119149759) if available, on mintty < 3.4.5
+On mintty (the default terminal emulator shipped with Cygwin) running 3.4.5 or
+later, fzf works out of the box in most cases. However, in some setups (for
+example when fzf is wrapped or embedded in another program, see
+https://github.com/junegunn/fzf/issues/4837) you need to set:
 
-If neither winpty is available and Mintty has a version older than 3.4.5, then `:FZF` in Vim will start an extra `cmd.exe` window on mintty to circumvent the aforementioned limitation.
-See https://github.com/junegunn/fzf/issues/3809 for further details.
+    export MSYS=enable_pcon
 
-Fzf works fine on ConEmu, the default Command Prompt (`cmd.exe`) and [Clink](https://github.com/chrisant996/clink-fzf) and in [Powershell](https://github.com/kelleyma49/PSFzf)
+If you see an error like `... fzf.exe: command not found`, set this variable.
+
+For fzf < 0.53, also add `--no-height` to `fzf`, and:
+
+- set `MSYS` to include `enable_pcon` on mintty 3.4.5 or later
+- call `fzf` with `winpty` as suggested [here](https://github.com/junegunn/fzf/issues/2798#issuecomment-2119149759) if available, on mintty older than 3.4.5
+
+If winpty is not available and mintty is older than 3.4.5, `:FZF` in Vim will
+start an extra `cmd.exe` window to circumvent the limitation. See
+https://github.com/junegunn/fzf/issues/3809 for further details.
+
+fzf works fine on [ConEmu](https://conemu.github.io/), the default Command Prompt
+(`cmd.exe`), [Clink](https://github.com/chrisant996/clink-fzf), and in
+[Powershell](https://github.com/kelleyma49/PSFzf).

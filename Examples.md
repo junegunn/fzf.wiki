@@ -692,7 +692,7 @@ fshow_name_status() {
   if command -v delta &> /dev/null ; then
     pager="delta --paging always --pager \"$pager\""
   fi
-  git log --color=always --name-status --date="format:%Y/%m/%d(%a) %T" --format="%x00%C(auto)%H %Creset@%C(cyan)%ad%x01%C(auto)%d%x01%C(magenta) %an <%ae>%x02%C(green)%B%Creset%x03" "$@" |
+  git log --color=always --name-status --date="format-local:%Y/%m/%d(%a) %T" --format="%x00%C(auto)%H %Creset@%C(cyan)%ad%x01%C(auto)%d%x01%C(magenta) %an <%ae>%x02%C(green)%B%Creset%x03" "$@" |
   perl -0 -ne \
     'if (m/\x01([^\x01]*)\x01/) { $s = $1; $s =~ s/\(/#\(/; $_ =~ s/\x01([^\x01]*)\x01/$s/; };
      if (m/\x02([^\x03]+)\x03/) { $s = $1; $s =~ s/[\r\n]+/ /gi; $_ =~ s/\x02([^\x03]+)\x03/ $s\x03/; };

@@ -128,6 +128,7 @@
 - [Homebrew support](https://github.com/thirteen37/fzf-brew)
 - https://github.com/m0squdev/apf [TUI package manager for managing Pacman, AUR, and Flatpak packages on Arch Linux]
 - [Solseek - A TUI Package Manager for Solus](https://github.com/clintre/solseek)
+- https://github.com/maxhayim/claude-code-sessions-viewer [visually browse and resume Claude Code sessions across all projects, with fuzzy search and live preview]
 
 ### Similar implementations
 

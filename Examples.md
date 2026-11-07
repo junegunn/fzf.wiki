@@ -2448,7 +2448,7 @@ pick_torrent() LBUFFER="transmission-remote -t $({
     done
 } | fzf --with-nth 2.. --accept-nth=1) -"
 zle -N pick_torrent
-vi_bindkey '^t' pick_torrent
+bindkey '^t' pick_torrent
 ```
 
 ### Pacman

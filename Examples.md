@@ -2442,14 +2442,13 @@ By default, it wraps around git bare repository but it could also be easily inte
 zsh keybinding to select a torrent with transmission-remote.
 
 ```zsh
-pick_torrent() LBUFFER="transmission-remote -t ${$({
+pick_torrent() LBUFFER="transmission-remote -t $({
     for torrent in ${(f)"$(transmission-remote -l)"}; do
-        torrent_name=$torrent[73,-1]
-        [[ $torrent_name != (Name|) ]] && echo ${${${(s. .)torrent}[1]}%\*} $torrent_name
+        [[ $torrent != (    ID|Sum)* ]] && echo ${${${(s. .)torrent}[1]}%\*} ${${(s. .)torrent}[10,-1]}
     done
-} | fzf)%% *} -"
+} | fzf --with-nth 2.. --accept-nth=1) -"
 zle -N pick_torrent
-bindkey '^o' pick_torrent
+vi_bindkey '^t' pick_torrent
 ```
 
 ### Pacman
